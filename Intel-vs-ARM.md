@@ -8,3 +8,7 @@ http://www.androidauthority.com/intel-vs-arm-future-mobile-technology-338340/
 
 Samsung Exynos, Qualcomm Snapdragon, Nvidia Tegra and Apple A7 platforms.
 
+http://www.infoworld.com/article/2610369/processors/intel-vs--arm--two-titans--tangled-fate.html
+
+ARM
+> could be stopped dead (0 MHz) and still work when it sped back up. That was a huge boon for ASIC designers trying to concentrate on their own logic, not someone else's.
