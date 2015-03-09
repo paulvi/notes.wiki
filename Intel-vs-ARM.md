@@ -12,3 +12,5 @@ http://www.infoworld.com/article/2610369/processors/intel-vs--arm--two-titans--t
 
 ARM
 > could be stopped dead (0 MHz) and still work when it sped back up. That was a huge boon for ASIC designers trying to concentrate on their own logic, not someone else's.
+
+> most processors today -- RISC or CISC -- are about three-quarters cache, with a little CPU core lurking in one corner of the chip. 
