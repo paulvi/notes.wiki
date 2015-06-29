@@ -1,4 +1,4 @@
-#　Quick research about Mocking HTTP server
+# Quick research about Mocking HTTP server
 
 Quick research about mocking HTTP server.
 WireMock seems to better and most commonly used, 
