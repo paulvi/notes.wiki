@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/981762/techniques-for-removing-old-data-on-oracle-databases
