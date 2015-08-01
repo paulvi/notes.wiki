@@ -1,0 +1,1 @@
+https://github.com/eclipse/thym/blob/master/CONTRIBUTING.md
