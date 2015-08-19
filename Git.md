@@ -21,3 +21,30 @@ Yet another way to revert all uncommitted changes (longer to type, but works fro
 This will remove all local untracked files, so only git tracked files remain:
 
    git clean -fdx
+
+
+
+## git using branches
+
+```
+git branch
+git checkout -b <branchName>
+
+git commit
+git push origin <branchName>
+
+git checkout master
+git merge <branchName>
+git push origin master
+
+git branch -d <branchName>
+git branch -a
+git branch -a -vv
+git push origin --delete <branchName>
+```
+
+## launch notepad++ from command line
+
+~set PATH=%PATH%;C:\Program Files (x86)\Notepad++~
+
+just start notepad++ filename
