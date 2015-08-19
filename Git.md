@@ -2,6 +2,12 @@ https://github.com/eclipse/thym/blob/master/CONTRIBUTING.md
 
 http://stackoverflow.com/questions/14075581/git-undo-all-uncommitted-changes
 
+```
+git reset
+git checkout .
+git clean -fdx
+```
+
 This will unstage all files you might have staged with git add:
 
     git reset
