@@ -1,3 +1,7 @@
+http://stackoverflow.com/questions/1587846/how-do-i-show-the-changes-which-have-been-staged
+
+![](http://images.abizern.org.s3.amazonaws.com/365git/March10/GitDiffSimple.png)
+
 https://github.com/eclipse/thym/blob/master/CONTRIBUTING.md
 
 http://stackoverflow.com/questions/14075581/git-undo-all-uncommitted-changes
