@@ -1,3 +1,11 @@
+http://stackoverflow.com/questions/2016901/viewing-unpushed-git-commits
+
+    git log origin/master..HEAD
+
+You can also view the diff using the same syntax
+
+    git diff origin/master..HEAD
+
 http://stackoverflow.com/questions/1587846/how-do-i-show-the-changes-which-have-been-staged
 
 ![](http://images.abizern.org.s3.amazonaws.com/365git/March10/GitDiffSimple.png)
