@@ -1,3 +1,8 @@
+http://stackoverflow.com/questions/3230074/git-pushing-specific-commit
+
+`git push <remotename> <commit SHA>:<remotebranchname>` should do the trick, provided <remotebranchname> already exists on the remote. If it doesn't, use   
+`git push <remotename> <commit SHA>:refs/heads/<remotebranchname>`
+
 http://stackoverflow.com/questions/2016901/viewing-unpushed-git-commits
 
     git log origin/master..HEAD
