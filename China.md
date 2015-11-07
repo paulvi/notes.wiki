@@ -11,3 +11,5 @@ Does it seem controversial? Well, Government says "data about Chinese citizens m
 --
 
 http://zhongguogaosugonglu.sokutu.com/photo.html
+
+![](http://www.chinahighway.com/imgs/2007-12/a154.jpg) 
