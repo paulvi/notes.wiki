@@ -7,3 +7,7 @@ Oh yeah, there's no #Facebook, no #twitter and some other thought-to-be-everywhe
 3 out of TOP 10 Largest Internet Companies are from China https://en.wikipedia.org/wiki/List_of_largest_Internet_companies
 
 Does it seem controversial? Well, Government says "data about Chinese citizens must not leave country" Would you think competing in #USA against US companies would be always fair?
+
+--
+
+http://zhongguogaosugonglu.sokutu.com/photo.html
