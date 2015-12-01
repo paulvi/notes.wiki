@@ -1,3 +1,6 @@
+http://www.nytimes.com/2015/12/01/business/international/china-renminbi-reserve-currency.html
+
+
 There's no #Google in #China. There's no google.com, no Google Map (they are old and inaccurate), no youtube, no Google Play store. There's no Google Data Centers in China. Expats and big companies may use VPN, but it is not reliable, 99% Chinese users don't.
 
 Using GA (Google Analitics) script or HTML like `<script src="https://ajax.googleapis` will block page load for 10-20 seconds or longer. If you put those script in the middle of page load, your page will never finish loading.
