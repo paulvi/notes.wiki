@@ -3,4 +3,4 @@
 
 > Those in control don't want a population capable of critical thinking.
 
-They want obedient workers, people just smart enough to run the machines and just dumb enough to passively accept their situation.
+> They want obedient workers, people just smart enough to run the machines and just dumb enough to passively accept their situation.
