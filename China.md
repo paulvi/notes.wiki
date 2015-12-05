@@ -1,3 +1,11 @@
+http://www.mckinseychina.com/why-china-should-move-state-owned-enterprises-out-of-beijing/
+
+This is real solution for objective that China has set recently.
+
+The only thing I would argue is reliance on airport. China has vast high-speed railways (300km/h)
+Moving HQ from Beijing to surrounding HeBei, would be 1-2 hours travel by train, while for short distance airplane would be actually slower (including time for trip to airport and on-boarding process)
+Also it is one more of objective by government to integrate Beijing with HeBei.
+
 http://www.mckinseychina.com/the-pace-of-change-is-increasing-in-chinas-financial-sector/
 
 http://www.michaelpage.com.cn/sites/michaelpage.com.cn/files/2014_15_China_Employee_Intentions_Report_Final.pdf
