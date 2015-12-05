@@ -1,3 +1,5 @@
+http://www.mckinseychina.com/the-pace-of-change-is-increasing-in-chinas-financial-sector/
+
 http://www.michaelpage.com.cn/sites/michaelpage.com.cn/files/2014_15_China_Employee_Intentions_Report_Final.pdf
 
 http://www.nytimes.com/2015/12/01/business/international/china-renminbi-reserve-currency.html
