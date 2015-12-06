@@ -1,3 +1,5 @@
+[5 Ways of Being Rejected by Chinese](http://mp.weixin.qq.com/s?__biz=MzA5MzE0MzA0Ng==&mid=401684035&idx=1&sn=c01b2b1ce5cf9efa20a27c0cd4342ee7&scene=2&srcid=1202XpCsv5re8ZXNJCyJwmks&from=timeline&isappinstalled=0#wechat_redirect)
+
 http://www.mckinseychina.com/why-china-should-move-state-owned-enterprises-out-of-beijing/
 
 This is real solution for objective that China has set recently.
