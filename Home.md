@@ -1,3 +1,5 @@
+- [是时候开始招募移动架构师了](http://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=401591012&idx=1&sn=3743c1b958139eb5fc3744166f4c7dbe&scene=1&srcid=120956SWVbMZ7DW85Z0chYKK)
+
 - Nowadays Big Data is just scalable server side, Mobile is just first client side to implement and Cloud is the only thing left to get organization hooked, as few can afford to run their own or have expertise for that.
 
 - There's blurred line between telling not all truth and telling not truth.
