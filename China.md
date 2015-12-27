@@ -1,3 +1,6 @@
+[http://www.360doc.com/content/11/1010/19/1122992_154971700.shtml](http://www.360doc.com/content/11/1010/19/1122992_154971700.shtml)
+[广州地铁全新规划](http://mt.sohu.com/20150709/n416461725.shtml)
+
 [Leading a Great Chinese Sales Team](https://www.linkedin.com/pulse/leading-great-chinese-sales-team-morry-morgan-%E8%8E%AB%E7%9D%BF-)
 
 [5 Ways of Being Rejected by Chinese](http://mp.weixin.qq.com/s?__biz=MzA5MzE0MzA0Ng==&mid=401684035&idx=1&sn=c01b2b1ce5cf9efa20a27c0cd4342ee7&scene=2&srcid=1202XpCsv5re8ZXNJCyJwmks&from=timeline&isappinstalled=0#wechat_redirect)
