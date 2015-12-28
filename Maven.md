@@ -1,3 +1,6 @@
+https://github.com/juven/maven-bash-completion
+
+
 from FAQ <http://maven.apache.org/general.html>
 
     mvn -Dplugin=test help:describe
