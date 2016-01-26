@@ -1,3 +1,9 @@
+Hedge funds betting against China eye 'Soros moment'
+http://www.reuters.com/article/us-china-forex-hedgefunds-idUSKCN0V41VG
+> If they wait to see if things change, they will be doing it increasingly from a position of weakness.
+
+
+
 http://www.sjgrand.cn/individual-income-tax-calculator
 
 [广州地铁规划2012-2040](http://www.360doc.com/content/11/1010/19/1122992_154971700.shtml) & 
