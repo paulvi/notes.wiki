@@ -7,3 +7,5 @@ http://www.ibm.com/developerworks/library/os-eclipse-dependencyvisualization/ind
   - http://schauder.github.io/degraph/ - current version 0.1.2
   - http://tattletale.jboss.org/ - latest release on 2012-02-17
   - http://structure101.com/downloads/#filter-product-any - [ ] 
+
+- http://stackoverflow.com/questions/2762939/view-osgi-bundles-dependencies
