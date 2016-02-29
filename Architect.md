@@ -4,5 +4,5 @@ Visualize dependencies
 http://www.ibm.com/developerworks/library/os-eclipse-dependencyvisualization/index.html
 - http://stackoverflow.com/questions/972087/how-can-i-visualize-jar-not-plugin-dependencies ->
 
-- http://schauder.github.io/degraph/ - current version 0.1.2
-- http://tattletale.jboss.org/ - latest release on 2012-02-17
+  - http://schauder.github.io/degraph/ - current version 0.1.2
+  - http://tattletale.jboss.org/ - latest release on 2012-02-17
