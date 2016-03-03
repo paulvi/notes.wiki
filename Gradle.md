@@ -1,5 +1,13 @@
 - https://services.gradle.org/distributions
 
+## plugins
+
+- https://github.com/researchgate/gradle-release
+- https://github.com/bmuschko/gradle-nexus-plugin
+
+
+## extra
+
 - http://stackoverflow.com/questions/13210037/how-to-use-sonatype-nexus-with-gradle-to-proxy-repsitories
 
 // https://docs.gradle.org/current/userguide/init_scripts.html
