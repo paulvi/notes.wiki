@@ -1,1 +1,15 @@
-https://services.gradle.org/distributions
+- https://services.gradle.org/distributions
+
+- http://stackoverflow.com/questions/13210037/how-to-use-sonatype-nexus-with-gradle-to-proxy-repsitories
+
+// https://docs.gradle.org/current/userguide/init_scripts.html
+```gradle
+/* add looking-up in local Maven repo, don't download twice! */
+allprojects {
+    repositories {
+        mavenLocal()
+    }
+}
+```
+
+- http://stackoverflow.com/questions/22650353/publish-android-library-to-nexus-with-gradle
