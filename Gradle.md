@@ -21,3 +21,6 @@ allprojects {
 ```
 
 - http://stackoverflow.com/questions/22650353/publish-android-library-to-nexus-with-gradle
+
+Fat Jars with Excluded provided Dependencies in Gradle http://www.tuicool.com/articles/aeMR7vi
+
