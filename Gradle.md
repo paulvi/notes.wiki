@@ -25,3 +25,7 @@ allprojects {
 
 Fat Jars with Excluded provided Dependencies in Gradle http://www.tuicool.com/articles/aeMR7vi
 
+## Jars
+
+- http://stackoverflow.com/questions/20008324/gradle-multiple-jars-from-single-source-folder
+- http://stackoverflow.com/questions/3445825/gradle-how-do-i-build-a-jar-with-a-lib-dir-with-other-jars-in-it
