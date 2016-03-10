@@ -4,6 +4,7 @@
 
 - https://github.com/researchgate/gradle-release
 - https://github.com/bmuschko/gradle-nexus-plugin
+- https://github.com/johnrengelman/shadow (fat jar)
 
 
 ## extra
