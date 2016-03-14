@@ -35,3 +35,10 @@ task copyDeps(type: Copy) {
     from configurations.runtime into "${buildDir}/deps"
 }
 ```
+
+```gradle
+//+ build in RAM drive
+if ( file("r:/").exists() ) {
+	rootProject.buildDir = 'r:/build/STS372/GradleSTSJavaQuickStart'
+}
+```
