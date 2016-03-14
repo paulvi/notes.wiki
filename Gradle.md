@@ -42,3 +42,8 @@ if ( file("r:/").exists() ) {
 	rootProject.buildDir = 'r:/build/STS372/GradleSTSJavaQuickStart'
 }
 ```
+
+http://www.romseysoftware.co.uk/2012/03/12/gradle-and-utf-8/
+```gradle
+[ compileJava, compileTestJava ]*.options*.encoding = 'UTF-8'
+```
