@@ -47,3 +47,5 @@ http://www.romseysoftware.co.uk/2012/03/12/gradle-and-utf-8/
 ```gradle
 [ compileJava, compileTestJava ]*.options*.encoding = 'UTF-8'
 ```
+
+`jar.manifest.writeTo("$buildDir/mymanifest.mf")` http://stackoverflow.com/questions/8973638/how-to-use-gradles-manifest-api-to-insert-a-manifest-mf-file-into-the-root-of
