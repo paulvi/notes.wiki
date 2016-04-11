@@ -1,0 +1,2 @@
+- https://flywaydb.org
+- http://swagger.io/ docs and sdk generation for APIs
