@@ -1,2 +1,2 @@
-- https://flywaydb.org
+- https://flywaydb.org database migration and schema update tool
 - http://swagger.io/ docs and sdk generation for APIs
