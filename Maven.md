@@ -1,3 +1,6 @@
+
+    mvn versions:dependency-updates-report
+
 https://github.com/juven/maven-bash-completion
 
 
