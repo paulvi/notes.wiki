@@ -1,3 +1,4 @@
+https://benkiew.wordpress.com/2015/01/20/maven-force-the-exclusion-of-dependencies/
 
     mvn versions:dependency-updates-report
 
