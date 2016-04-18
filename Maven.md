@@ -1,3 +1,5 @@
+http://www.ibm.com/developerworks/library/j-5things13/ (moify jar manifest, and copy dependencies into folder)
+
 https://benkiew.wordpress.com/2015/01/20/maven-force-the-exclusion-of-dependencies/
 
     mvn versions:dependency-updates-report
