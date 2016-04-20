@@ -1,3 +1,5 @@
+Super POM https://github.com/apache/maven/blob/trunk/maven-model-builder/src/main/resources/org/apache/maven/model/pom-4.0.0.xml#L53
+
 http://www.ibm.com/developerworks/library/j-5things13/ (moify jar manifest, and copy dependencies into folder)
 
 https://benkiew.wordpress.com/2015/01/20/maven-force-the-exclusion-of-dependencies/
