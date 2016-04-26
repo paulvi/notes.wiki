@@ -1,3 +1,22 @@
+	<plugin>
+		<groupId>org.apache.maven.plugins</groupId>
+		<artifactId>maven-compiler-plugin</artifactId>
+		<configuration>
+			<includes>
+				<include>lib/*.jar</include>
+			</includes>
+		</configuration>
+	</plugin>
+	
+		
+	<dependency>
+            <groupId>group</groupId>
+            <artifactId>dependency</artifactId>
+            <version>1.0.0</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/lib/TWL.jar</systemPath>
+        </dependency>		
+
 Super POM https://github.com/apache/maven/blob/trunk/maven-model-builder/src/main/resources/org/apache/maven/model/pom-4.0.0.xml#L53
 
 http://www.ibm.com/developerworks/library/j-5things13/ (moify jar manifest, and copy dependencies into folder)
