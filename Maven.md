@@ -1,3 +1,11 @@
+http://stackoverflow.com/questions/15894066/adding-embeded-dependency-in-maven
+
+           <Embed-Dependency>
+                groupId=org.hibernate;artifactId=hibernate-core,
+                groupId=org.hibernate;artifactId=hibernate-entitymanager,
+                groupId=org.hibernate.common;artifactId=hibernate-commons-annotations
+            </Embed-Dependency>
+
 from [add-a-dependency-in-maven](http://stackoverflow.com/questions/396245/add-a-dependency-in-maven), http://blog.valdaris.com/post/custom-jar/
 https://olemortenamundsen.wordpress.com/2008/05/22/maven-dependency-hell/
 
