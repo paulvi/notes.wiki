@@ -50,7 +50,6 @@ Read more about Maven <http://maven.apache.org/> and Gradle <http://gradle.org/>
 ## Maven
 
 Maven is now used in 60-80% of projects worldwide.
-We are to skip it in 
 
 1) Maven standard folder layout
 
