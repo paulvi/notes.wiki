@@ -1,3 +1,23 @@
+
+
+# Maven
+
+## Roadmap
+
+https://cwiki.apache.org/confluence/display/MAVEN/Maven+4.0.0
+
+## Notes
+
+http://stackoverflow.com/questions/3147714/how-to-skip-install-phase-in-maven-build-if-i-already-have-this-version-installe
+
+       <plugin>
+          <artifactId>maven-install-plugin</artifactId>
+          <version>X.Y</version>
+          <configuration>
+            <skip>true</skip>
+          </configuration>
+        </plugin>
+
 from [add-a-dependency-in-maven](http://stackoverflow.com/questions/396245/add-a-dependency-in-maven), http://blog.valdaris.com/post/custom-jar/
 https://olemortenamundsen.wordpress.com/2008/05/22/maven-dependency-hell/
 
