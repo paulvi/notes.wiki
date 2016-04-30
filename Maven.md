@@ -1,3 +1,11 @@
+# Maven
+
+## Roadmap
+
+https://cwiki.apache.org/confluence/display/MAVEN/Maven+4.0.0
+
+## Notes
+
 http://stackoverflow.com/questions/15894066/adding-embeded-dependency-in-maven
 
            <Embed-Dependency>
@@ -5,6 +13,20 @@ http://stackoverflow.com/questions/15894066/adding-embeded-dependency-in-maven
                 groupId=org.hibernate;artifactId=hibernate-entitymanager,
                 groupId=org.hibernate.common;artifactId=hibernate-commons-annotations
             </Embed-Dependency>
+
+from [add-a-dependency-in-maven](http://stackoverflow.com/questions/396245/add-a-dependency-in-maven), http://blog.valdaris.com/post/custom-jar/
+https://olemortenamundsen.wordpress.com/2008/05/22/maven-dependency-hell/
+
+
+http://stackoverflow.com/questions/3147714/how-to-skip-install-phase-in-maven-build-if-i-already-have-this-version-installe
+
+       <plugin>
+          <artifactId>maven-install-plugin</artifactId>
+          <version>X.Y</version>
+          <configuration>
+            <skip>true</skip>
+          </configuration>
+        </plugin>
 
 from [add-a-dependency-in-maven](http://stackoverflow.com/questions/396245/add-a-dependency-in-maven), http://blog.valdaris.com/post/custom-jar/
 https://olemortenamundsen.wordpress.com/2008/05/22/maven-dependency-hell/
@@ -91,3 +113,4 @@ help:help
 help:system
   Displays a list of the platform details like system properties and environment
   variables.
+  

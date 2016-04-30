@@ -1,3 +1,21 @@
+
+http://stackoverflow.com/questions/27349972/spring-boot-and-jpa-2-0
+
+configurations.all {
+    resolutionStrategy.eachDependency { DependencyResolveDetails details ->
+        // Use Hibernate 4.2
+        if (details.requested.name == "hibernate-entitymanager") {
+            details.useTarget "org.hibernate:hibernate-entitymanager:4.2.16.Final"
+        }
+        // Use JPA 2.0
+        if (details.requested.name == "hibernate-jpa-2.1-api") {
+            details.useTarget "org.hibernate.javax.persistence:hibernate-jpa-2.0-api:1.0.1.Final"
+        }
+    }
+}
+
+
+
 - https://services.gradle.org/distributions
 
 ## plugins
