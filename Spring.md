@@ -1,4 +1,4 @@
-
+[Docs summary](https://github.com/paulvi/spring-projects-links-to-docs-and-examples-summary/blob/master/README.md)
 
 ## Spring Data
 
