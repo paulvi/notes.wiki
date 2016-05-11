@@ -1,5 +1,7 @@
 # Maven
 
+mvn clean install -DskipTests
+
 ## Roadmap
 
 https://cwiki.apache.org/confluence/display/MAVEN/Maven+4.0.0
