@@ -1,0 +1,1 @@
+http://www.devopsderek.com/blog/2012/11/13/list-and-disconnect-postgresql-db-sessions/
