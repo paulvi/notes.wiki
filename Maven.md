@@ -1,5 +1,7 @@
 # Maven
 
+http://www.mojohaus.org/build-helper-maven-plugin/usage.html
+
 mvn clean install -DskipTests
 
 ## Roadmap
