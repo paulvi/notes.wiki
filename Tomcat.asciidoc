@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/23780201/why-does-tomcat-start-so-much-slower-with-shared-libraries
