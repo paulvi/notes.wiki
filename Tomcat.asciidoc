@@ -1,1 +1,5 @@
 http://stackoverflow.com/questions/23780201/why-does-tomcat-start-so-much-slower-with-shared-libraries
+
+http://www.ntu.edu.sg/home/ehchua/programming/howto/Tomcat_HowTo.html
+
+https://wolfpaulus.com/journal/mac/tomcat8/
