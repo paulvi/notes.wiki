@@ -11,3 +11,13 @@ JPA Inheritance https://en.wikibooks.org/wiki/Java_Persistence/Inheritance
 http://stackoverflow.com/questions/27626825/spring-data-jpa-query-by-example
 
 Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#auditing
+
+## i18n
+
+- http://viralpatel.net/blogs/spring-3-mvc-internationalization-i18n-localization-tutorial-example/
+- http://stackoverflow.com/questions/9605828/email-internationalization-using-velocity-freemarker-templates
+- http://www.mkyong.com/spring/spring-resource-bundle-with-resourcebundlemessagesource-example/
+
+##　Ｔｅｍｐｌａｔｅ　Ｅｎｇｉｎｅｓ
+
+http://stackoverflow.com/questions/3168559/why-would-i-use-a-templating-engine-jsp-include-and-jstl-vs-tiles-freemarker
