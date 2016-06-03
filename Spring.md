@@ -17,6 +17,35 @@ Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#audi
 - http://viralpatel.net/blogs/spring-3-mvc-internationalization-i18n-localization-tutorial-example/
 - http://stackoverflow.com/questions/9605828/email-internationalization-using-velocity-freemarker-templates
 - http://www.mkyong.com/spring/spring-resource-bundle-with-resourcebundlemessagesource-example/
+@EnableTransactionManagement
+@SpringBootApplication
+@EnableConfigurationProperties({ SysSettings.class })
+public class Application extends WebMvcConfigurerAdapter {
+ 
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+ 
+    @Bean
+    public LocaleResolver localeResolver() {
+        SessionLocaleResolver slr = new SessionLocaleResolver();
+        slr.setDefaultLocale(Locale.CHINA);
+        return slr;
+    }
+ 
+    @Bean
+    public LocaleChangeInterceptor localeChangeInterceptor() {
+        LocaleChangeInterceptor lci = new LocaleChangeInterceptor();
+        lci.setParamName("lang");
+        return lci;
+    }
+ 
+    @Override
+    public void addInterceptors(InterceptorRegistry registry) {
+        registry.addInterceptor(localeChangeInterceptor());
+    }
+ 
+}
 
 ##　Ｔｅｍｐｌａｔｅ　Ｅｎｇｉｎｅｓ
 
