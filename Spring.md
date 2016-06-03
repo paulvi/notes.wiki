@@ -17,6 +17,8 @@ Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#audi
 - http://viralpatel.net/blogs/spring-3-mvc-internationalization-i18n-localization-tutorial-example/
 - http://stackoverflow.com/questions/9605828/email-internationalization-using-velocity-freemarker-templates
 - http://www.mkyong.com/spring/spring-resource-bundle-with-resourcebundlemessagesource-example/
+
+```
 @EnableTransactionManagement
 @SpringBootApplication
 @EnableConfigurationProperties({ SysSettings.class })
@@ -46,6 +48,20 @@ public class Application extends WebMvcConfigurerAdapter {
     }
  
 }
+```
+http://stackoverflow.com/questions/24786962/define-default-locale-and-treat-exceptions-for-spring-locale-interceptor
+```
+<bean id="localeChangeInterceptor"
+   class="org.springframework.web.servlet.i18n.LocaleChangeInterceptor">
+    <property name="paramName" value="lang" />
+</bean>
+
+<bean id="localeResolver"
+    class="org.springframework.web.servlet.i18n.CookieLocaleResolver">
+    <property name="defaultLocale" value="pt" />
+</bean>
+```
+
 
 ##　Ｔｅｍｐｌａｔｅ　Ｅｎｇｉｎｅｓ
 
