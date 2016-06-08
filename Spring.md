@@ -3,7 +3,7 @@
 Examples
 
 1. https://github.com/khoubyari/spring-boot-rest-example
-2. https://github.com/jrodenbostel/beyond-the-examples
+2. https://github.com/jrodenbostel/beyond-the-examples [blog](https://justinrodenbostel.com/2014/05/13/part-4-internationalization-in-spring-boot/)
 3. https://github.com/citerus/dddsample-core
 
 ## Spring Boot
