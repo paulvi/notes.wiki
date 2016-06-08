@@ -1,5 +1,11 @@
 [Docs summary](https://github.com/paulvi/spring-projects-links-to-docs-and-examples-summary/blob/master/README.md)
 
+Examples
+
+1. https://github.com/khoubyari/spring-boot-rest-example
+2. https://github.com/jrodenbostel/beyond-the-examples
+3. https://github.com/citerus/dddsample-core
+
 ## Spring Boot
 
 http://stackoverflow.com/questions/23217002/how-do-i-tell-spring-boot-which-main-class-to-use-for-the-executable-jar
