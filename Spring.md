@@ -18,6 +18,8 @@ http://stackoverflow.com/questions/27626825/spring-data-jpa-query-by-example
 
 Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#auditing
 
+[DATAJPA-22 Provide access to EntityManager API for JPA repositories](https://jira.spring.io/browse/DATAJPA-22)
+
 ## i18n
 
 - http://viralpatel.net/blogs/spring-3-mvc-internationalization-i18n-localization-tutorial-example/
