@@ -24,6 +24,7 @@ Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#audi
 
 - http://stackoverflow.com/questions/23435937/how-to-test-spring-data-repositories -> https://github.com/mmnaseri/spring-data-mock
 - http://g00glen00b.be/testing-spring-data-repository/ -> https://github.com/springtestdbunit/spring-test-dbunit
+- http://www.petrikainulainen.net/programming/spring-framework/spring-data-jpa-tutorial-integration-testing/
 
 ## i18n
 
