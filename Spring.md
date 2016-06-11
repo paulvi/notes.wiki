@@ -20,6 +20,11 @@ Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#audi
 
 [DATAJPA-22 Provide access to EntityManager API for JPA repositories](https://jira.spring.io/browse/DATAJPA-22)
 
+### Spring Data repository unit testing
+
+- http://stackoverflow.com/questions/23435937/how-to-test-spring-data-repositories -> https://github.com/mmnaseri/spring-data-mock
+- http://g00glen00b.be/testing-spring-data-repository/ -> https://github.com/springtestdbunit/spring-test-dbunit
+
 ## i18n
 
 - http://viralpatel.net/blogs/spring-3-mvc-internationalization-i18n-localization-tutorial-example/
