@@ -20,6 +20,8 @@ Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#audi
 
 [DATAJPA-22 Provide access to EntityManager API for JPA repositories](https://jira.spring.io/browse/DATAJPA-22)
 
+http://www.petrikainulainen.net/programming/spring-framework/spring-data-jpa-tutorial-part-four-jpa-criteria-queries/
+
 ### Spring Data repository unit testing
 
 - http://stackoverflow.com/questions/23435937/how-to-test-spring-data-repositories -> https://github.com/mmnaseri/spring-data-mock
