@@ -19,6 +19,7 @@ http://stackoverflow.com/questions/27626825/spring-data-jpa-query-by-example
 Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#auditing
 
 [DATAJPA-22 Provide access to EntityManager API for JPA repositories](https://jira.spring.io/browse/DATAJPA-22)
+-> [custom example](https://github.com/spring-projects/spring-data-jpa/tree/master/src/test/java/org/springframework/data/jpa/repository/custom), but better look at latest reference
 
 http://www.petrikainulainen.net/programming/spring-framework/spring-data-jpa-tutorial-part-four-jpa-criteria-queries/
 
