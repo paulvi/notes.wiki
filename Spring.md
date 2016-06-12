@@ -83,3 +83,83 @@ http://stackoverflow.com/questions/24786962/define-default-locale-and-treat-exce
 ##　Ｔｅｍｐｌａｔｅ　Ｅｎｇｉｎｅｓ
 
 http://stackoverflow.com/questions/3168559/why-would-i-use-a-templating-engine-jsp-include-and-jstl-vs-tiles-freemarker
+
+## Tomcat
+
+https://github.com/wacai/spring-boot-starter-logback-access
+
+Use Java 6
+
+        <tomcat.version>7.0.59</tomcat.version> <!-- for Java6: default Tomcat 8 requires Java 7-->
+        <!-- for Java6: JTA API compatibility - see dependencyManagement section
+While the Java Transaction API itself doesn’t require Java 7 the official API jar contains classes that
+have been built to require Java 7. If you are using JTA then you will need to replace the official JTA 1.2
+API jar with one that has been built to work on Java 6. To do so, exclude any transitive dependencies
+on javax.transaction:javax.transaction-api and replace them with a dependency on
+org.jboss.spec.javax.transaction:jboss-transaction-api_1.2_spec:1.0.0.Final
+         -->
+    </properties>
+ 
+
+    <dependencyManagement>
+         <dependencies>
+            <dependency>
+                <!-- Import dependency management from Spring Boot -->
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-dependencies</artifactId>
+                <version>${spring-boot.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <!-- for Java6: from spring-boot-starter-tomcat -->       
+            <dependency>
+                <groupId>org.apache.tomcat.embed</groupId>
+                <artifactId>tomcat-embed-core</artifactId>
+                <version>${tomcat.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.tomcat.embed</groupId>
+                <artifactId>tomcat-embed-el</artifactId>
+                <version>${tomcat.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.tomcat.embed</groupId>
+                <artifactId>tomcat-embed-logging-juli</artifactId>
+                <version>${tomcat.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.tomcat.embed</groupId>
+                <artifactId>tomcat-embed-websocket</artifactId>
+                <version>${tomcat.version}</version>
+            </dependency>
+            <!-- for Java6: 2 more from spring-boot-starter-jdbc--> 
+            <dependency>
+                <groupId>org.apache.tomcat</groupId>
+                <artifactId>tomcat-jdbc</artifactId>
+                <version>${tomcat.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.tomcat</groupId>
+                <artifactId>tomcat-juli</artifactId>
+                <version>${tomcat.version}</version>
+            </dependency>
+            <!-- for Java6: exclude any transitive dependencies on javax.transaction:javax.transaction-api 
+            and replace them with a dependency on org.jboss.spec.javax.transaction:jboss-transaction-api_1.2_spec:1.0.0.Final -->
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-starter-data-jpa</artifactId>
+                <version>${spring-boot.version}</version>
+                <exclusions>
+                    <exclusion>
+                        <groupId>javax.transaction</groupId>
+                        <artifactId>javax.transaction-api</artifactId>
+                    </exclusion>
+                </exclusions>
+            </dependency>
+            <dependency>
+                <groupId>org.jboss.spec.javax.transaction</groupId>
+                <artifactId>jboss-transaction-api_1.2_spec</artifactId>
+                <version>1.0.0.Final</version>
+            </dependency>
+```
