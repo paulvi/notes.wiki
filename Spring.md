@@ -23,6 +23,15 @@ Auditing http://docs.spring.io/spring-data/jpa/docs/current/reference/html/#audi
 
 http://www.petrikainulainen.net/programming/spring-framework/spring-data-jpa-tutorial-part-four-jpa-criteria-queries/
 
+### Specification vs Join
+
+http://stackoverflow.com/questions/29348742/spring-data-jpa-creating-specification-query-fetch-joins
+
+```java
+@Query(value = "select g from Gene g left join fetch g.attributes join fetch g.aliases where g.symbol = ?1 order by g.entrezGeneId")
+List<Gene> findBySymbol(String symbol);
+```
+
 ### Spring Data repository unit testing
 
 - http://stackoverflow.com/questions/23435937/how-to-test-spring-data-repositories -> https://github.com/mmnaseri/spring-data-mock
