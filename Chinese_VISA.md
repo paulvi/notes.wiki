@@ -1,3 +1,5 @@
+http://thatbackpacker.com/2013/09/11/how-to-get-chinese-visa-hong-kong/
+
 [visainchina.com](http://www.visainchina.com/visa1.htm) lists L,M,Z,Q,
 
 [Q2 visa extention](https://answers.travelchinaguide.com/question/599527.htm)
@@ -5,3 +7,7 @@
 Searching 外国籍人签证在深圳:
 
 1. http://www.gessasz.com/ -> 400-098-8581 -> 18033076067 WeChat Benny for visa service
+also 0755-25915062
+
+2. http://www.b2bkk.com/com/maiziwen/sell/itemid-7278248.html 详情咨询腾博江先生13316920273
+深圳腾博国际商务有限公司前海分部
