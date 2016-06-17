@@ -1,5 +1,7 @@
 http://thatbackpacker.com/2013/09/11/how-to-get-chinese-visa-hong-kong/
 
+http://www.saporedicina.com/english/get-a-chinese-visa-in-hong-kong/ -> http://www.fbt-chinavisa.com.hk/services.html
+
 [visainchina.com](http://www.visainchina.com/visa1.htm) lists L,M,Z,Q,
 
 [Q2 visa extention](https://answers.travelchinaguide.com/question/599527.htm)
