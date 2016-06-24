@@ -1,4 +1,4 @@
-http://thatbackpacker.com/2013/09/11/how-to-get-chinese-visa-hong-kong/
+http://thatbackpacker.com/2013/09/11/how-to-get-chinese-visa-hong-kong/ -> [China Travel Service (Hong Kong) Limited](http://www.ctshk.com/english/useful/chinesevisa.htm)
 
 http://www.saporedicina.com/english/get-a-chinese-visa-in-hong-kong/ -> http://www.fbt-chinavisa.com.hk/services.html [Rm. 916-917, New Mandarin Plaza Tower B, 14 Science Museum Road, East T.S.T., Kowloon, HK](http://www.fbt-chinavisa.com.hk/contact.html)
 
