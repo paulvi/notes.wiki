@@ -27,3 +27,7 @@ Crosscutting concerns are the features of your design that may apply across all 
 -    Exception Management. How you handle and log exceptions, and provide notification when required.
 -    Logging and Instrumentation. How you determine which information to log, how to make the logging configurable, and determine what level of instrumentation is required.
 -    Validation. How you determine where and how to perform validation; the techniques you choose for validating on length, range, format, and type; how you constrain and reject input invalid values; how you sanitize potentially malicious or dangerous input; and how you can define and reuse validation logic across your application's layers and tiers.
+
+### LInks 
+
+- http://www.open-open.com/lib/view/open1460209702222.html
