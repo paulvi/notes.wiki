@@ -100,3 +100,47 @@
 你有什么值得爱，
 
 你配吗？”
+
+## Feedback
+
+Thank you for your recommendations and stack transition!
+感谢你的建议！ 以及你交接的技术心得及案例！
+
+Your team thinking impresses me deeply! I think it is helpful to for our team ability. Thank you very much.
+你的团队协作思维给我非常深刻的印象，对团队能力提升会有很大帮助！谢谢你！
+
+I have two suggustions for you. 
+我有以下两个建议，供你参考：
+
+No.1, to improve Chinese communication ability.
+1、提升中文沟通能力。
+
+You must not only speak Chinese, but also translate English material into Chinese. Most Chinese people like reading Chinese not English.
+除了口语交流，一些技术资料也需要转化为中文，很多中国人看到长篇的英文技术资料就头疼。
+
+Although you have done well in Chinese, you still have difficulties in complex business comprehension. A good architect must grasp business so that he can design well.
+虽然中文交流已经很不错，但是你对复杂业务的沟通还是有较大损失。而一个好的架构师必须要理解业务，然后结合业务特性有针对性的去设计。
+
+No.2, to adapt to Chinese team culture as you can.
+2、尽量适应团队文化。
+
+In China, an architect is taken as a top expert. He must have the ability to make a good architecture for other developers to use to develop programs efficiently.
+在中国人眼里架构师是技术高手，架构师需要能够快速搭建合适的架构、供其他开发人员在此基础上无障碍的开发.
+
+However, you want develpoers to try your imcomplete examples and solve the coming up problems. Although you can help solve those problems, developers don't like it.
+而你则希望大家一起来尝试、遇到障碍再来解决。这样会冲突比较大。
+
+
+Lastly, I think you a very responsible man. You take your family, colleagues, and work in heart. You are a very popular person. 
+最后，你是一个非常有责任心的人！ 你对你的家人、同事、工作都能用心投入！
+
+I believe you can find a job fit more for you.
+相信你能在中国找到合适你的工作！
+
+Please keep in touch with me！
+请保持联系！
+
+Yours Sincerely,
+谢谢！
+
+
