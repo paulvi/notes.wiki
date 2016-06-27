@@ -1,3 +1,5 @@
+[Anemic](http://martinfowler.com/bliki/AnemicDomainModel.html) vs Rich Domain Model
+
 Three-tier architecture: [wiki](https://en.wikipedia.org/wiki/Multitier_architecture)
 
 - Presentation tier
