@@ -1,4 +1,26 @@
-May-20th-architect-group-meeting
+# 0
+
+Best direction for architecture are business needs and requirements.
+While some technology innovation can enable new features, starting using them without business need will make project more complex and worse. (See YAGNI)
+
+On March 16th Architect group meeting was accompanied by Si Zong and Han YiZong.
+Bee2c product current and future were discussed.
+
+The expectation are 
+
+General
+- to speed up team work 
+- increase efficiency, eliminate time waste over old tools and approaches
+
+Performance
+- [industry] standard response within 0.5s for basic integrations, no longer then 5s for processing operations (only that user can accept to wait) ETCA-6226
+- double maximum daily served users from 20 000 to 40 000 within standard response
+- double maximum monthly saved users from 56 000 to 100 000 within standard response 
+
+- English version (incl ETCA-6227)
+- Maintenance message ETCA-6225
+
+#1 May-20th-architect-group-meeting
 
 - New modules with new stack requires independent team of 2-3 developers that work 100% on one project,
 	but we don't have these resources as old guys can only devote 20% of time
