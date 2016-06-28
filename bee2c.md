@@ -10,3 +10,84 @@ May-20th-architect-group-meeting
 - Architecture approach is to use application per subsystem, and these subsystem apps have average hardware requirements
 - Need new server to arrange systems
 
+# 2
+
+New project
+- requirements
+
+Desision
+- seprate Application (We can't continue to put all new feature into exisitng app)
+- new database (We can't continue to use Oracle DB for all),
+ we needed simple database and we selected PostgreSQL,
+ as proposed by Han YiZong and confirmed on Architects group
+
+## Technology stack
+- ETC Bee2c software stack 软件堆栈  
+http://10.18.223.133/svn/ETC100/src/bee2c.spring/trunk/
+
+Spring MVC + FreeMarker
+
+Spring core 4.2.x
+JPA 2 (over hibernate)
+Spring MVC 4.2.x
+jackson
+logback
+
+Looking for feedback (if no feedback do not use in production only for prototyping)
+- Spring Boot 1.3 for bootstraping
+- Spring Data Repositories API (instead of JPA 2)
+
+## Environment and tools
+
+Standard environment document: exact recommended locations
+- JDK 8
+- Maven 3.3
+- Eclipse Mars.2
+
+# 3 months summary
+
+start architects group 
+lead to make decisions on frameworks, stacks and approaches
+quicken-up communication cycles
+
+old
+analyze old code base:
+	50 minutes build; 1,5GB in size, .java files 375MB, 69 modules, 
+	and a lot of small issues that needs time and cooperation to clean up
+spent enough time for get a sense of work ammount, finally decided
+	not to pursue putting all new functionailty into the same 1 application	and the same database
+
+new
+infrastructure
+new Spring-based stack for learning and adopting
+
+## Trainings
+attended:
+新员工3天培训
+SD系列数据库核心技术架构实战峰会（深圳站） http://www.huodongjia.com/event-930942.html
+made:
+Maven, Gradle, Nexus
+Spring boot and current work sharing, get the feeling and know value part for a project
+
+
+Plan: 
+as architect
+- continue to fulfill goal set on March 16th meeting
+- address 5+ issues from Problem_list.xls as talked over with Chen.Ledan
+- architects group
+- CODE STANDARD
+- solid software design practices
+- supervise code quality
+- make sure pair-reviews go on
+- Unit and integration testing automation
+- delivery pipeline, automatic deployment int INTegration, UAT environemnt
+- quicken-up communication cycles
+continue both old and new threads:
+- mavenize bee2c 100%
+- share, educate about new Spring-based stack
+
+Principles
+	- sharing knowledge is power
+	- one new thing at a time
+	- engineering excellence 
+
