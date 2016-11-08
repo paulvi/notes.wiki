@@ -32,4 +32,4 @@ TODO
 
 from [msysgit/wiki](https://github.com/msysgit/msysgit/wiki/Git-and-Proxy-Servers)
 
-    git config http.proxy http://127.0.0.1:3213
+    git config --global http.proxy http://127.0.0.1:3213
