@@ -27,3 +27,9 @@ In case you still cannot login, please set Google DNS on your PC: 8.8.8.8 and 8.
 ### Gradle
 
 TODO
+
+### Git
+
+from [msysgit/wiki](https://github.com/msysgit/msysgit/wiki/Git-and-Proxy-Servers)
+
+    git config http.proxy http://127.0.0.1:3213
