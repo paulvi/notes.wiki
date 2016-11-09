@@ -1,5 +1,7 @@
 # Maven
 
+- `versions-maven-plugin` see http://www.mojohaus.org/versions-maven-plugin/ or `mvn versions:help`
+
 http://www.mojohaus.org/build-helper-maven-plugin/usage.html
 
 mvn clean install -DskipTests
