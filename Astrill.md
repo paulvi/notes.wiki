@@ -26,7 +26,14 @@ In case you still cannot login, please set Google DNS on your PC: 8.8.8.8 and 8.
 
 ### Gradle
 
-TODO
+    gradlew -Dhttp.proxyHost=127.0.0.1 -Dhttp.proxyPort=3213 -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=3213
+
+or `project.properties` in project root
+
+`systemProp.http.proxyHost=127.0.0.1`
+`systemProp.http.proxyPort=3213`
+`systemProp.https.proxyHost=127.0.0.1`
+`systemProp.https.proxyPort=3213`
 
 ### Git
 
