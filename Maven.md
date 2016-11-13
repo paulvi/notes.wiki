@@ -1,5 +1,7 @@
 # Maven
 
+http://stackoverflow.com/questions/14934299/how-to-get-package-version-at-running-tomcat/14950571#14950571
+
 ## Template
 
 ```xml
