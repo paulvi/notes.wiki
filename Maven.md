@@ -1,6 +1,9 @@
 # Maven
 
-http://stackoverflow.com/questions/14934299/how-to-get-package-version-at-running-tomcat/14950571#14950571
+Read Maven version
+
+- http://stackoverflow.com/questions/14934299/how-to-get-package-version-at-running-tomcat/14950571#14950571
+- http://stackoverflow.com/questions/3532135/using-maven-to-output-the-version-number-to-a-text-file/15330577#15330577
 
 ## Template
 
