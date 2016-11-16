@@ -1,0 +1,1 @@
+http://workplace.stackexchange.com/questions/79675/im-technical-referent-but-i-lost-the-lead-for-technical-decisions
