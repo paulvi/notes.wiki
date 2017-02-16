@@ -2,6 +2,28 @@ check CPU
 
 `cat /proc/cpuinfo`
 
+check Memory
+
+`cat /proc/meminfo`
+
 check processes
 
 `top`
+
+## Turn Ubuntu Server into Desktop
+
+great video https://channel9.msdn.com/Blogs/raw-tech/How-to-RDP-to-your-Linux-desktop-in-Azure
+
+```
+ssh into VM with Putty
+sudo apt-get update
+sudo apt-get install lxde\ubuntu-desktop\etc
+sudo apt-get install xrdp
+echo startlxde > ~/.xsession
+sudo /etc/init.d/xrdp start
+open port 3389 in Azure firewall
+RDP to Ubuntu desktop :)
+```
+
+from http://askubuntu.com/questions/322122/switching-from-server-to-desktop (2G downloads)
+`sudo apt-get install ubuntu-desktop`
