@@ -1,0 +1,1 @@
+http://apple.stackexchange.com/questions/2862/whats-a-good-windows-rdp-client-for-mac -> http://cord.sourceforge.net/
