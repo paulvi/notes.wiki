@@ -6,6 +6,10 @@ check Memory
 
 `cat /proc/meminfo`
 
+[Monitor memory](http://askubuntu.com/questions/9642/how-can-i-monitor-the-memory-usage)
+
+`watch -n 5 free -m`
+
 check processes
 
 `top`
