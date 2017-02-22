@@ -35,3 +35,7 @@ RDP to Ubuntu desktop :)
 
 from http://askubuntu.com/questions/322122/switching-from-server-to-desktop (2G downloads)
 `sudo apt-get install ubuntu-desktop`
+
+Notes:
+
+WiFi on Ubuntu bug: http://askubuntu.com/questions/470279/internet-slow-on-ubuntu-14-04
