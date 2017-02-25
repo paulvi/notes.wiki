@@ -53,3 +53,5 @@ __ 	   .. 能否在成功与失败的工作中进行创造性的工作？
 7. Is there anything specific that has affected your scores?
 	有什么特别的影响你的分数吗？
 ```
+
+[devops-organizational-culture](https://www.infoq.com/articles/devops-organizational-culture)
