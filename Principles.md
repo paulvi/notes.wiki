@@ -8,4 +8,4 @@ Do change processes right before trying to automate them.
 
 ## Personal principles
 - People first. Success is first defined by people cooperation. If we are to walk together over long time we are to resolve any personal misunderstanding and conflicts of interests.
-- Do not tolerate lie in any form. Building up trust relationship through openness and showing results of work
+- Do not tolerate lie in any form. Build up trust relationship through openness and showing results of work. Lie kills trust.
