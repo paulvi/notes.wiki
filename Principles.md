@@ -1,4 +1,4 @@
-## Few principles for Software Engineering:
+## A few principles for Software Engineering:
 - Software quality cannot be added. It is has to be cared from the begging with right architecture and engineering practices. The later someone starts to clean it up, the more things will and should be cut. Uncared software becomes debt instead of asset, and dies painfully.
 - "It is impossible to automate mess. It will be automated mess." used to say my first mentor 15+ years ago. So it is all starts with clarification and organizing things.
 Do change processes right before trying to automate them.
