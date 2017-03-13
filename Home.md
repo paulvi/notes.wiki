@@ -1,3 +1,14 @@
+## Companies
+
+
+About partnershiponai https://www.partnershiponai.org/
+
+https://techcrunch.com/2016/09/28/facebook-amazon-google-ibm-and-microsoft-come-together-to-create-historic-partnership-on-ai/
+
+
+
+## Some quotes
+
 > Trying to reuse a class too often dragged in more unwanted stuff than the cat does in the whole year.
 from http://bnd.bndtools.org/chapters/110-introduction.html
 
