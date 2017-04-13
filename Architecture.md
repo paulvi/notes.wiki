@@ -31,3 +31,6 @@ Crosscutting concerns are the features of your design that may apply across all 
 ### LInks 
 
 - http://www.open-open.com/lib/view/open1460209702222.html
+- https://en.wikipedia.org/wiki/Multitier_architecture
+- https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)
+- https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
