@@ -10,6 +10,11 @@ Examples
 
 http://stackoverflow.com/questions/23217002/how-do-i-tell-spring-boot-which-main-class-to-use-for-the-executable-jar
 
+## Spring Data & Web
+
+`HandlerMethodArgumentResolver` and `page`, `size` parameters  
+http://stackoverflow.com/questions/15578555/spring-data-web-pagination-page-parameter-not-working
+
 ## Spring Data & JPA
 
 JPA Inheritance https://en.wikibooks.org/wiki/Java_Persistence/Inheritance
