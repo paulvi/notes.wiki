@@ -1,2 +1,2 @@
 - https://flywaydb.org database migration and schema update tool
-- http://swagger.io/ docs and sdk generation for APIs
+- http://swagger.io/ docs and sdk generation for APIs (has a lot integrations listed at http://swagger.io/open-source-integrations/, particular [Springfox](http://springfox.io) (uses Spring MVC annotations) )
