@@ -56,6 +56,10 @@ https://cwiki.apache.org/confluence/display/MAVEN/Maven+4.0.0
 
 ## Notes
 
+Install File Using POM instead of commandline
+https://stackoverflow.com/questions/9892612/install-file-using-pom-instead-of-commandline  
+https://stackoverflow.com/questions/13237022/maven-pom-file-for-installing-multiple-3rd-party-commercial-libraries
+
 http://stackoverflow.com/questions/15894066/adding-embeded-dependency-in-maven
 
            <Embed-Dependency>
