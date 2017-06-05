@@ -1,6 +1,15 @@
-check Linux version (https://www.symantec.com/connect/articles/commands-check-linux-version-release-name-kernel-version)
+Check Linux version (https://www.symantec.com/connect/articles/commands-check-linux-version-release-name-kernel-version)
 
 `cat /proc/version`
+
+List users:
+
+`cut -d: -f1 /etc/passwd`
+
+Add user:
+
+
+## Check hardware
 
 check CPU
 
