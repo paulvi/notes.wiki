@@ -8,6 +8,8 @@ List users:
 
 Add user:
 
+`useradd username`
+
 
 ## Check hardware
 
