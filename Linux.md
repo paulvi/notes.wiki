@@ -10,6 +10,10 @@ Add user:
 
 `useradd username`
 
+See logged-in users
+
+`w` or `who`
+
 
 ## Check hardware
 
