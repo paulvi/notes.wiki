@@ -1,3 +1,7 @@
+check Linux version (https://www.symantec.com/connect/articles/commands-check-linux-version-release-name-kernel-version)
+
+`cat /proc/version`
+
 check CPU
 
 `cat /proc/cpuinfo`
