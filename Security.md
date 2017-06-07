@@ -5,6 +5,8 @@ https://jwt.io/
 
 for Java - https://github.com/jwtk/jjwt
 
+## For Spring Security
+
 1. Great example https://www.toptal.com/java/rest-security-with-jwt-spring-security-and-java -> https://github.com/szerhusenBC/jwt-spring-security-demo
 
 2. Other example http://www.baeldung.com/spring-security-oauth-jwt -> https://github.com/Baeldung/spring-security-oauth
@@ -16,5 +18,6 @@ it mentions
 </dependency>
 ```
 
-see https://github.com/spring-projects/spring-security-oauth/tree/master/spring-security-jwt
+see https://github.com/spring-projects/spring-security-oauth/tree/master/spring-security-jwt  
+and docs http://projects.spring.io/spring-security-oauth/docs/oauth2.html
 
