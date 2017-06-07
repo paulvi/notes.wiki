@@ -21,3 +21,6 @@ it mentions
 see https://github.com/spring-projects/spring-security-oauth/tree/master/spring-security-jwt  
 and docs http://projects.spring.io/spring-security-oauth/docs/oauth2.html
 
+3. Step by step tutorial
+https://auth0.com/blog/securing-spring-boot-with-jwts/ -> https://github.com/auth0-blog/spring-boot-jwts
+
