@@ -1,4 +1,6 @@
 
+http://virgo47.wordpress.com/2014/07/27/restful-spring-security-with-authentication-token/ -> https://github.com/virgo47/restful-spring-security
+
 # JWT
 
 https://jwt.io/
