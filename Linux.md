@@ -27,8 +27,8 @@ check Memory
 
 [Monitor memory](http://askubuntu.com/questions/9642/how-can-i-monitor-the-memory-usage)
 
-`watch -n 5 free -m`
-or
+`watch -n 5 free -m`  
+or  
 htop `sudo apt-get install htop`
 
 ![](https://i.stack.imgur.com/09ONi.png)
