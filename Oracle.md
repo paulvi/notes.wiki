@@ -1,5 +1,13 @@
 # Oracle DB
 
+## Installing
+
+
+Developers VM images
+http://www.oracle.com/technetwork/community/developer-vm/index.html
+
+## SQL
+
 http://www.oracle.com/webfolder/technetwork/tutorials/obe/db/12c/r1/odb_quickstart/odb_quick_start.html
 
 ```sql
