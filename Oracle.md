@@ -3,8 +3,10 @@
 ## Installing
 
 
-Developers VM images
-http://www.oracle.com/technetwork/community/developer-vm/index.html
+Developers VM images  
+http://www.oracle.com/technetwork/community/developer-vm/index.html =>  
+MySQL and Oracle Enterprise Manager Developer VM  
+http://www.oracle.com/technetwork/community/developer-vm/mysql-oem-vm-2355166.html
 
 ## SQL
 
