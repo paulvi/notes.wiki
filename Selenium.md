@@ -4,9 +4,10 @@ Links
 - http://www.seleniumeasy.com/maven-tutorials
 - https://wunder.io/blog/creating-and-running-a-simple-selenium-webdriver-test/2011-09-15 has example 1
 - http://www.guru99.com/maven-jenkins-with-selenium-complete-tutorial.html
+- Sonatype book https://books.sonatype.com/mcookbook/reference/ch08s02.html
 
 selenium maven plugin is not updated since 2012
-https://github.com/SeleniumHQ/selenium/issues/686
+https://github.com/SeleniumHQ/selenium/issues/686#issuecomment-312583819
 
 ### Example 1
 
