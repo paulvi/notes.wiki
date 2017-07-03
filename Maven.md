@@ -204,4 +204,35 @@ http://stackoverflow.com/questions/13040788/how-to-elimate-the-maven-enforcer-pl
   </pluginManagement>
 </build>
 ```
-  
+ 
+### Spring Boot
+
+     <packaging>${packaging.type}</packaging>
+
+to the POM file and then setting different profiles for JAR and WAR:
+
+      <profiles>
+        <profile>
+          <id>jar</id>
+          <properties>
+            <packaging.type>jar</packaging.type>
+          </properties>
+        </profile>
+        <profile>
+          <id>war</id>
+          <properties>
+            <packaging.type>war</packaging.type>
+          </properties>
+          <dependencies>
+            <dependency>
+              <groupId>org.springframework.boot</groupId>
+              <artifactId>spring-boot-starter-tomcat</artifactId>
+              <scope>provided</scope>
+            </dependency>
+          </dependencies>
+        </profile>
+      </profiles>
+
+Not that both .jar and .war can be run with  
+`java -jar name.war`
+
