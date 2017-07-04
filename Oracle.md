@@ -1,7 +1,27 @@
 # Oracle DB
 
+[Oracle Database Editions](https://docs.oracle.com/cd/B28359_01/license.111/b28287/editions.htm#DBLIC109)
+
+## Download 11g R2
+
+http://www.oracle.com/technetwork/database/enterprise-edition/downloads/112010-linuxsoft-085393.html  
+ 	Download 	linux_11gR2_database_1of2.zip (1,285,396,902 bytes) (cksum - 2237015228)
+  	Download 	linux_11gR2_database_2of2.zip (995,359,177 bytes) (cksum - 2649514514)
+
+
 ## Installing
 
+[Oracle Database Online Documentation 11g Release 2 (11.2)](http://docs.oracle.com/cd/E11882_01/nav/portal_11.htm)
+
+[Operating system requirements](http://docs.oracle.com/cd/E11882_01/install.112/e24322/pre_install.htm#LACLI1249)
+
+
+
+### Ubuntu
+
+https://askubuntu.com/questions/566734/how-to-install-oracle-11gr2-on-ubuntu-14-04
+
+### Dev images
 
 Developers VM images  
 http://www.oracle.com/technetwork/community/developer-vm/index.html =>  
