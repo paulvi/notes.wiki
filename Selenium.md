@@ -1,4 +1,7 @@
 
+- https://github.com/paulvi/selenium-test-automation-with-maven
+- https://github.com/paulvi/selenium-for-spring-boot
+
 Links 
 
 - http://www.seleniumeasy.com/maven-tutorials
