@@ -17,7 +17,7 @@ http://www.oracle.com/technetwork/database/enterprise-edition/downloads/112010-l
 
 [Operating system requirements](http://docs.oracle.com/cd/E11882_01/install.112/e24322/pre_install.htm#LACLI1249)
 
-
+[Introducing the `oracle-rdbms-server-12cR1-preinstall` and `oracle-rdbms-server-11gR2-preinstall` RPM for Oracle Linux](http://www.oracle.com/technetwork/articles/servers-storage-admin/ginnydbinstallonlinux-488779.html)
 
 ### Ubuntu
 
