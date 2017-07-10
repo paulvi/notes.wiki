@@ -1,3 +1,5 @@
+compare https://binary-repositories-comparison.github.io/
+
 Nexus in installed within
 https://github.com/rgl/nexus-vagrant/blob/master/provision/provision.sh#L122
 
