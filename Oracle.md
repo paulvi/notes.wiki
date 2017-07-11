@@ -4,6 +4,15 @@ http://docs.oracle.com/en/database/
 
 [Oracle Database Editions](https://docs.oracle.com/cd/B28359_01/license.111/b28287/editions.htm#DBLIC109)
 
+[11gR2 OS requirements](https://docs.oracle.com/cd/E11882_01/relnotes.112/e23558/toc.htm#CHDFHIEA)  
+RHEL 6.x and RHEL 7.x are officially supported.
+
+[RHEL versions](https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux#RHEL_6)  
+6.6, also termed Update 6, 13 October 2014 (kernel 2.6.32-504)
+
+[Oracle DB version and release dates](https://en.wikipedia.org/wiki/Oracle_Database#Releases_and_versions)  
+Oracle Database 11g Release 2: 11.2.0.1–11.2.0.4 (patchset as of August 2013)
+
 ## Download 11g R2
 
 http://www.oracle.com/technetwork/database/enterprise-edition/downloads/112010-linuxsoft-085393.html  
