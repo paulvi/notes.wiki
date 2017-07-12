@@ -58,3 +58,12 @@ from http://askubuntu.com/questions/322122/switching-from-server-to-desktop (2G 
 Notes:
 
 WiFi on Ubuntu bug: http://askubuntu.com/questions/470279/internet-slow-on-ubuntu-14-04
+
+## Disk
+
+Check space
+
+df command - Shows the amount of disk space used and available on Linux file systems.
+du command - Display the amount of disk space used by the specified files and for each subdirectory.
+
+    du -a <folder> | sort -n -r | head -n 10
