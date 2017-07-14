@@ -67,3 +67,16 @@ df command - Shows the amount of disk space used and available on Linux file sys
 du command - Display the amount of disk space used by the specified files and for each subdirectory.
 
     du -a <folder> | sort -n -r | head -n 10
+```
+df -h
+
+fdisk -l
+
+vgs
+
+pvs
+
+lvs
+```
+
+https://documentation.cpanel.net/display/CKB/How+to+Manage+your+Hard+Drive+Space
