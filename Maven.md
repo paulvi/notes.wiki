@@ -1,6 +1,6 @@
 # Maven
 
-https://github.com/juven/maven-bash-completion
+https://github.com/juven/maven-bash-completion ; https://github.com/jdillon/mvnsh
 
 Read Maven version
 
