@@ -1,3 +1,14 @@
+https://askubuntu.com/questions/46757/catalina-home-vs-catalina-base 
+
+CATALINA_HOME contains the binary.
+CATALINA_BASE contains conf, logs, webapps, work and temp. 1 for every tomcat instance.
+
+```
+/opt/apache-tomcat-7.0-32
+/opt/apache-tomcat-7.0.39
+/opt/apache-tomcat-7       (symbolic link to apache-tomcat-7.0.32)
+```
+
 http://stackoverflow.com/questions/23780201/why-does-tomcat-start-so-much-slower-with-shared-libraries
 
 http://www.ntu.edu.sg/home/ehchua/programming/howto/Tomcat_HowTo.html
