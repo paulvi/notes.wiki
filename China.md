@@ -1,3 +1,6 @@
+[Tencent and Alibaba are invited to invest in CRC, apply face recognition to the checking of train tickets](http://www.caixinglobal.com/2017-07-17/101117275.html)
+
+
 Hedge funds betting against China eye 'Soros moment'
 http://www.reuters.com/article/us-china-forex-hedgefunds-idUSKCN0V41VG
 > If they wait to see if things change, they will be doing it increasingly from a position of weakness.
