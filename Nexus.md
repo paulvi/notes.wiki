@@ -3,6 +3,8 @@ compare https://binary-repositories-comparison.github.io/
 Nexus in installed within
 https://github.com/rgl/nexus-vagrant/blob/master/provision/provision-nexus.sh
 
+Primitive install (as root) but with nginx configured http://www.cnblogs.com/dennisit/p/4546307.html
+
 # Nexus
 
 ## Installing Nexus
