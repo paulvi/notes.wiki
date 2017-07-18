@@ -80,3 +80,8 @@ lvs
 ```
 
 https://documentation.cpanel.net/display/CKB/How+to+Manage+your+Hard+Drive+Space
+
+## Monitoring
+
+http://xmodulo.com/open-source-log-monitoring-tools-linux.html
+
