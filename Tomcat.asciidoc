@@ -1,7 +1,7 @@
 https://askubuntu.com/questions/46757/catalina-home-vs-catalina-base 
 
-CATALINA_HOME contains the binary.
-CATALINA_BASE contains conf, logs, webapps, work and temp. 1 for every tomcat instance.
+- CATALINA_HOME contains the binary.
+- CATALINA_BASE contains conf, logs, webapps, work and temp. 1 for every tomcat instance.
 
 ```
 /opt/apache-tomcat-7.0-32
