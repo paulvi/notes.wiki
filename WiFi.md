@@ -1,3 +1,7 @@
+```cmd
+netsh wlan connect xiongdi-C
+netsh wlan disconnect
+```
 
 - https://www.howtogeek.com/214080/how-to-turn-your-windows-pc-into-a-wi-fi-hotspot/
 ```
