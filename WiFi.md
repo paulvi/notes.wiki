@@ -5,6 +5,11 @@
      netsh wlan start hostednetwork
 ```
 
+Check status
+```
+netsh wlan show hostednetwork
+```
+
 Tools below actually are using the above [Windows method](http://www.istartedsomething.com/20090516/windows-7-native-virtual-wifi-technology-microsoft-research/):
 
 - https://virtualrouter.codeplex.com/
