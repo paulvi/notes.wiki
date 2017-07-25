@@ -84,6 +84,11 @@ http://stackoverflow.com/questions/3147714/how-to-skip-install-phase-in-maven-bu
           </configuration>
         </plugin>
 
+
+## Dependencies
+
+https://stackoverflow.com/questions/364114/can-i-add-jars-to-maven-2-build-classpath-without-installing-them
+
 from [add-a-dependency-in-maven](http://stackoverflow.com/questions/396245/add-a-dependency-in-maven), http://blog.valdaris.com/post/custom-jar/
 https://olemortenamundsen.wordpress.com/2008/05/22/maven-dependency-hell/
 
