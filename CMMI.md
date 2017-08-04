@@ -12,3 +12,7 @@ in place, a project or organization maps its processes to the process areas
 in this model. 
 
 [CMMI-DEV v1.3](http://resources.sei.cmu.edu/asset_files/TechnicalReport/2010_005_001_15287.pdf)
+
+> ” Using the continuous 
+representation enables you to achieve “capability levels.” Using the staged 
+representation enables you to achieve “maturity levels.” 
