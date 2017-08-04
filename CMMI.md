@@ -27,4 +27,12 @@ sophistication as the organization improves.
 the insight and competence of the process group until an infrastructure to 
 support more disciplined and widespread improvement is in place. 
 
+The five Engineering process areas 
+in CMMI-DEV are as follows: 
+     Product Integration (PI) 
+Requirements Development (RD)
+     Technical Solution (TS) 
+     Validation (VAL) 
+     Verification (VER) 
+
 
