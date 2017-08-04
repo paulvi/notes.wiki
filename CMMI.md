@@ -16,3 +16,11 @@ in this model.
 > ” Using the continuous 
 representation enables you to achieve “capability levels.” Using the staged 
 representation enables you to achieve “maturity levels.” 
+
+> The maturity level of an organization provides a way to characterize its 
+performance. Experience has shown that organizations do their best when 
+they focus their process improvement efforts on a manageable number of 
+process areas at a time and that those areas require increasing 
+sophistication as the organization improves. 
+
+
