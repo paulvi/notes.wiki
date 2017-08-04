@@ -2,3 +2,9 @@ https://www.benlinders.com/2010/cmmi-v1-3-agile/ -> https://www.sei.cmu.edu/libr
 
 > In CMMI SCAMPI A Assessment, CMMI templates are used as the evidences or records for the implementation of one or more CMMI Process Areas and their associated Specific Practices (SPs).
 quoted from http://www.cmmi-templates.com/
+
+> To determine whether these processes are 
+in place, a project or organization maps its processes to the process areas 
+in this model. 
+
+[CMMI-DEV v1.3](http://resources.sei.cmu.edu/asset_files/TechnicalReport/2010_005_001_15287.pdf)
