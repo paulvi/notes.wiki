@@ -23,4 +23,8 @@ they focus their process improvement efforts on a manageable number of
 process areas at a time and that those areas require increasing 
 sophistication as the organization improves. 
 
+> Maturity level 1 process improvement activities may depend primarily on 
+the insight and competence of the process group until an infrastructure to 
+support more disciplined and widespread improvement is in place. 
+
 
