@@ -57,6 +57,8 @@ ___________________________________________________________________
 
 [devops-organizational-culture](https://www.infoq.com/articles/devops-organizational-culture)
 
+![](https://cdn.infoq.com/statics_s1_20170810-0346/resource/articles/devops-organizational-culture/en/resources/1tabel1.jpg)
+
 Links
 - http://agilemanifesto.org/, 
 - http://www.extremeprogramming.org/, 
