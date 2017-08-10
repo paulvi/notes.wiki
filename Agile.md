@@ -55,3 +55,11 @@ __ 	   .. 能否在成功与失败的工作中进行创造性的工作？
 ```
 
 [devops-organizational-culture](https://www.infoq.com/articles/devops-organizational-culture)
+
+Links
+- http://agilemanifesto.org/, 
+- http://www.extremeprogramming.org/, 
+- https://en.wikipedia.org/wiki/Agile_software_development
+- https://msdn.microsoft.com/en-us/library/dd997578(v=vs.120).aspx
+- https://www.codeproject.com/articles/604417/agile-software-development-methodologies-and-how-t
+- https://msdn.microsoft.com/en-us/library/bb668964.aspx
