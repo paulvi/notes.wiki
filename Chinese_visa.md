@@ -18,5 +18,7 @@ also 0755-25915062
 
 ### Income tax and fapiao
 
+- http://salary.directhr.net/
 - http://www.whatsonxiamen.com/xiamen-info-699.html
 - http://www.linkedin.com/pulse/income-tax-planning-expat-employees-china-jackie-you-cfa
+- "Paying Foreign Employees in China: Individual Income Tax & Salary Planning" http://www.china-briefing.com/news/2015/02/11/paying-foreign-employees-tax-planning.html
