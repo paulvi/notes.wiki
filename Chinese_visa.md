@@ -23,3 +23,4 @@ also 0755-25915062
 - http://www.linkedin.com/pulse/income-tax-planning-expat-employees-china-jackie-you-cfa
 - "Paying Foreign Employees in China: Individual Income Tax & Salary Planning" http://www.china-briefing.com/news/2015/02/11/paying-foreign-employees-tax-planning.html
 - http://www.china-briefing.com/news/2015/01/28/paying-foreign-employees-individual-income-tax.html
+- "Incentives in Shenzhen for Attracting Foreign Talent" http://www.china-briefing.com/news/2017/08/01/incentives-shenzhen-attracting-foreign-talent.html
