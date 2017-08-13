@@ -13,3 +13,10 @@ also 0755-25915062
 
 2. http://www.b2bkk.com/com/maiziwen/sell/itemid-7278248.html 详情咨询腾博江先生13316920273
 深圳腾博国际商务有限公司前海分部
+
+## Life in China
+
+### Income tax and fapiao
+
+- http://www.whatsonxiamen.com/xiamen-info-699.html
+- http://www.linkedin.com/pulse/income-tax-planning-expat-employees-china-jackie-you-cfa
