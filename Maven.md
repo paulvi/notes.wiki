@@ -1,5 +1,11 @@
 # Maven
 
+https://stackoverflow.com/questions/2596655/how-do-i-suppress-maven-assembly-plugin-skipping-files-that-are-already-added-o
+
+edit `MAVEN_HOME/conf/logging/simplelogger.properties`  
+add
+`org.slf4j.simpleLogger.log.org.codehaus.plexus.archiver.jar.JarArchiver=warn`
+
 https://github.com/juven/maven-bash-completion ; https://github.com/jdillon/mvnsh
 
 Read Maven version
