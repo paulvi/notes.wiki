@@ -1,3 +1,5 @@
+    alias ll='ls -l'
+
 Check Linux version (https://www.symantec.com/connect/articles/commands-check-linux-version-release-name-kernel-version)
 
 `cat /proc/version`
