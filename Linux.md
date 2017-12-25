@@ -8,6 +8,10 @@ Renaming
 - https://askubuntu.com/questions/704361/why-is-my-network-interface-named-enp0s25-instead-of-eth0
 - https://askubuntu.com/questions/689501/how-to-rename-network-interface-in-15-10
 
+lis PCI devices
+
+    lspci
+
 Alias
 
     alias ll='ls -l'
