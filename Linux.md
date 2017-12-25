@@ -4,6 +4,8 @@ Why `enp0s3` and not `eth0` https://askubuntu.com/questions/704035/no-eth0-liste
 
     ifconfig enp0s3 192.168.0.111 netmask 255.255.255.0
 
+Alias
+
     alias ll='ls -l'
 
 # Check Linux version
