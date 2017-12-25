@@ -1,4 +1,10 @@
+# Unsorted
+
+Why `enp0s3` and not `eth0` https://askubuntu.com/questions/704035/no-eth0-listed-in-ifconfig-a-only-enp0s3-and-lo
+
     alias ll='ls -l'
+
+# Check Linux version
 
 Check Linux version (https://www.symantec.com/connect/articles/commands-check-linux-version-release-name-kernel-version)
 
