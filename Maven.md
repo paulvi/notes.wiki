@@ -4,6 +4,11 @@ Go Offline
 
     mvn dependency:go-offline
 
+Download suources and javadocs
+
+    mvn dependency:sources
+    mvn dependency:resolve -Dclassifier=javadoc
+
 https://stackoverflow.com/questions/2596655/how-do-i-suppress-maven-assembly-plugin-skipping-files-that-are-already-added-o
 
 edit `MAVEN_HOME/conf/logging/simplelogger.properties`  
