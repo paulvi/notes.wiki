@@ -1,5 +1,9 @@
 # Maven
 
+Go Offline
+
+    mvn dependency:go-offline
+
 https://stackoverflow.com/questions/2596655/how-do-i-suppress-maven-assembly-plugin-skipping-files-that-are-already-added-o
 
 edit `MAVEN_HOME/conf/logging/simplelogger.properties`  
