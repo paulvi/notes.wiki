@@ -103,5 +103,39 @@ Remark: For Nexus2 it was https://nexusserver/nexus/content/groups/public
 
 Our Nexus is at http://192.168.4.98:8081/
 
+## Deploying to Nexus
 
+To share code, that is not under the same version control
+
+
+Update pom.xml
+
+```
+<distributionManagement>
+    ...
+    <repository>
+      <id>deploymentRepo</id>
+      <name>Internal Releases</name>
+      <url>http://192.168.4.98:8081/repository/maven-releases/</url>
+    </repository>
+    ...
+</distributionManagement>
+```
+
+(was `http://nexusserver:8081/nexus/content/repositories/releases` in Nexus 2)
+
+Then for maven ~/.m2/settings.xml add (this is default deployment user in Nexus)
+
+```
+<server>
+  <id>deploymentRepo</id>
+  <username>deployment</username>
+  <password>deployment123</password>
+</server>
+```
+
+then `mvn deploy`
+
+See https://stackoverflow.com/questions/6950346/infrastructure-with-maven-jenkins-nexus, 
+https://github.com/sonatype/nexus-book-examples/issues/22
 
