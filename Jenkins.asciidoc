@@ -1,6 +1,7 @@
 
 ## Script to list credentials
 
+```grovy
 def creds = com.cloudbees.plugins.credentials.CredentialsProvider.lookupCredentials(
     com.cloudbees.plugins.credentials.common.StandardUsernameCredentials.class,
     Jenkins.instance,
@@ -8,5 +9,6 @@ def creds = com.cloudbees.plugins.credentials.CredentialsProvider.lookupCredenti
     null
 );
 for (c in creds) {
-     println(c.id + ": " + c.description + c.password)
+     println(c.id + " " + c.password + " : " + c.description )
 }
+```
