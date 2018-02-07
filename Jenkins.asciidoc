@@ -12,3 +12,5 @@ for (c in creds) {
      println(c.id + " " + c.password + " : " + c.description )
 }
 ```
+
+from https://wiki.jenkins.io/display/JENKINS/Jenkins+Script+Console#JenkinsScriptConsole-ExampleGroovyscripts
