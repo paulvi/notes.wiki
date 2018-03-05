@@ -1,3 +1,11 @@
+2 open-source PKI (Public key infrastructure) implementations in Java.
+
+The 1st one is used in Europe,
+the second one is developed by Chinese person now in Huawei
+ 
+https://www.ejbca.org/ - https://sourceforge.net/projects/ejbca/
+https://github.com/xipki/xipki
+
 ## Companies
 
 
