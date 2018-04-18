@@ -24,28 +24,31 @@ My OS is Ubuntu 16.04 LTS (this tuto was done in a fresh virtual machine).
 
 For the Ethereum client, I am using Geth (the Go implementation of the Ethereum protocole). I believe that Geth is easy to install with plenty of great tutorials out there, so I am not gonna cover any installation here. I am currently running Geth 1.7.3-stable:
 
+```
 $ geth version
 Geth
 Version: 1.7.3-stable
 Git Commit: 4bb3c89d44e372e6a9ab85a8be0c9345265c763a
 Architecture: amd64
 Protocol Versions: [63 62]
-
+```
 and Geth 1.8.1-stable
 
+```
 $ geth version
 Geth
 Version: 1.8.1-stable
 Git Commit: 1e67410e88d2685bc54611a7c9f75c327b553ccc
 Architecture: amd64
 Protocol Versions: [63 62]
-
+```
 I strongly recommend to check the Geth Command Line Interface documentation. You’re gonna need it. A lot.
 1. Let’s get started
 1.0 overview
 
 Let’s start by the end… For clarity, this is what you are supposed to get when you will have completed Chapter 1.
 
+```
 devnet$ tree -L 2
 .
 ├── accounts.txt
@@ -59,14 +62,15 @@ devnet$ tree -L 2
     ├── geth
     ├── keystore
     └── password.txt
+```
+### 1.1 create a workspace
 
-1.1 create a workspace
-
+```
 $ mkdir devnet
 $ cd devnet
 devnet$ mkdir node1 node2
-
-1.2 create your accounts
+```
+### 1.2 create your accounts
 
 The accounts (also called wallet) hold a private-public key pair that are required for interacting with any blockchain. Any mining node (strictly speaking the nodes will not be mining but voting) needs to be able to sign transactions (using their private key) and to identify itself on the network (the address is derived from the public key). Therefore we need at least two accounts, one per node.
 
@@ -74,42 +78,48 @@ In Geth jargon, a voting node is called a Sealer.
 
 for node 1 :
 
+```
 devnet$ geth --datadir node1/ account new
 Your new account is locked with a password. Please give a password. Do not forget this password.
 Passphrase: pwdnode1 (for example)
 Repeat passphrase: pwdnode1
 Address: {87366ef81db496edd0ea2055ca605e8686eec1e6}
-
+```
 for node 2 :
 
+```
 devnet$ geth --datadir node2/ account new
 Your new account is locked with a password. Please give a password. Do not forget this password.
 Passphrase: pwdnode2 (for example)
 Repeat passphrase: pwdnode2
 Address: {08a58f09194e403d02a1928a7bf78646cfc260b0}
+```
 
 This creates the keystore/ folder containing your account file. Notice that the last part of the file name in keystore/ is the address of your account (also printed in the terminal just above).
 
 I suggest to copy these two addresses from the terminal screen and to save them in a text file. That will ease some copy-pasting job later on. However remember that you can read those addesses from the UTC-datetime-address file in keystore/.
 
+```
 devnet$ echo '87366ef81db496edd0ea2055ca605e8686eec1e6' >> accounts.txt
 devnet$ echo '08a58f09194e403d02a1928a7bf78646cfc260b0' >> accounts.txt
-
+```
 For each node, I propose to save your password in a file. That will ease some process for later on (such as unlocking your account)
 
+```
 devnet$ echo 'pwdnode1' > node1/password.txt
 devnet$ echo 'pwdnode2' > node2/password.txt
+```
+### 1.3 create your Genesis file
 
-1.3 create your Genesis file
+A genesis file is the file used to initialize the blockchain. The very first block, called the genesis block, is crafted based on the parameters in the `genesis.json` file.
 
-A genesis file is the file used to initialize the blockchain. The very first block, called the genesis block, is crafted based on the parameters in the genesis.json file.
+Geth comes with a bunch of exectuables such as `puppeth` or `bootnode` . You can find the complete list on the Geth github. Puppeth removes the pain of creating a genesis file from scratch (and does much more). Start puppeth :
 
-Geth comes with a bunch of exectuables such as puppeth or bootnode . You can find the complete list on the Geth github. Puppeth removes the pain of creating a genesis file from scratch (and does much more). Start puppeth :
-
-devnet$ puppeth
+`devnet$ puppeth`
 
 and happily answer the questions (every value can be updated by hand later on, so don’t spent too much time engineering it for your first trials).
 
+```
 Please specify a network name to administer (no spaces, please)
 > devnet
 What would you like to do? (default = stats)
@@ -148,7 +158,7 @@ What would you like to do? (default = stats)
  4. Deploy network components
 > 2
 
-1. Modify existing fork rules
+ 1. Modify existing fork rules
  2. Export genesis configuration
 > 2
 
@@ -162,50 +172,58 @@ What would you like to do? (default = stats)
  3. Track new remote server
  4. Deploy network components
 > ^C // ctrl+C to quit puppeth
-
+```
 Side note : from Clique PoA EIP#225
 
-    PoA doesn’t have mining rewards
+>    PoA doesn’t have mining rewards
 
 So I would highly suggest that you allocate some ethers (defined in the unit of wei) to a bunch of addresses in the genesis file, otherwise you’ll hand up without any ether and thus will not be able to pay for your transactions. You could have a gasPrice of zero but that sometimes leads to undesired behavior from the nodes that could go under the radar (like not broadcasting pending transaction depending on the config of the other nodes on the network). I encourage you nevertheless to play with every parameter :)
-1.4 Initialize your nodes
+
+### 1.4 Initialize your nodes
 
 Now that we have the genesis.json file, let’s forge the genesis block ! Each node MUST be initialize with the SAME genesis file.
 
+```
 devnet$ geth --datadir node1/ init genesis.json
 devnet$ geth --datadir node2/ init genesis.json
-
+```
 tada ! done.
 
 Side note : how does your node know about the genesis parameters when joining the Ethereum Mainnet or the Ropsten testnet, or the Rinkeby testnet ? They are already defined in the source code in params/config.go.
-1.5 Create a bootnode
+
+### 1.5 Create a bootnode
 
 A bootnode only purpose is to helping nodes discovering each others (remember, the Ethereum blockchain is a peer-to-peer network). Nodes could have dynamic IP, being turned off, and on again. The bootnode is usually ran on a static IP and thus acts like a pub where nodes know they will find their mates.
 
 Initialize the bootnode :
 
-devnet$ bootnode -genkey boot.key
+	devnet$ bootnode -genkey boot.key
 
 This creates a value called the enode uniquely identifying your bootnode (more on this soon) and we store this enode in the boot.key file.
-1.6 Midway celebration
+
+### 1.6 Midway celebration
 
 Congrats ! Chapter 1 is done :) try
 
-devnet$ tree -L 2
+	devnet$ tree -L 2
 
 and compare the output with the section 1.0. Hopefully you should get the same tree.
 
 At this point the setup is done and we are ready to make this blockchain live.
-2. Make it live
-2.1 Start the bootnode service
 
+## 2. Make it live
+
+### 2.1 Start the bootnode service
+
+```
 devnet$ bootnode -nodekey boot.key -verbosity 9 -addr :30310
 INFO [02-07|22:44:09] UDP listener up                          self=enode://3ec4fef2d726c2c01f16f0a0030f15dd5a81e274067af2b2157cafbf76aa79fa9c0be52c6664e80cc5b08162ede53279bd70ee10d024fe86613b0b09e1106c40@[::]:30310
-
+```
 I like to have some verbosity for my bootnode as it is nice to see when the nodes are playing ping-pong on the network (meaning it’s working!).
 
 Feel free to use any port you like but please avoid the mainstream ones (like 80 for HTTP). 30303 is used for the public ethereum networks.
-2.2 Starting your nodes
+
+### 2.2 Starting your nodes
 
 Big time ! Finally (but usually here the troubles arrive too).
 
@@ -213,6 +231,7 @@ Everything in one huge command ! I am gonna cover some options but please do you
 
 starting node 1
 
+```
 devnet$ geth --datadir node1/ --syncmode 'full' --port 30311 --rpc --rpcaddr 'localhost' --rpcport 8501 --rpcapi 'personal,db,eth,net,web3,txpool,miner' --bootnodes 'enode://3ec4fef2d726c2c01f16f0a0030f15dd5a81e274067af2b2157cafbf76aa79fa9c0be52c6664e80cc5b08162ede53279bd70ee10d024fe86613b0b09e1106c40@127.0.0.1:30310' --networkid 1515 --gasprice '1' -unlock '0x87366ef81db496edd0ea2055ca605e8686eec1e6' --password node1/password.txt --mine
 
     --syncmode 'full' helps preventing the error Discarded Bad Propagated Block.
