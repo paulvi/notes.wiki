@@ -1,4 +1,6 @@
-
+https://en.wikipedia.org/wiki/List_of_Canon_products  
+https://en.wikipedia.org/wiki/Canon_EOS_1300D  
+https://en.wikipedia.org/wiki/Canon_EOS_2000D for 1500D/2000D  
 
 Canon EOS 1300D
 https://www.canon.co.uk/support/consumer_products/products/cameras/digital_slr/eos-1300d.aspx
