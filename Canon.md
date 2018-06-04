@@ -1,4 +1,17 @@
 
+
+Canon EOS 1300D
+https://www.canon.co.uk/support/consumer_products/products/cameras/digital_slr/eos-1300d.aspx
+no drivers available
+http://www.canon.com.cn/product/1300d/spec1.html
+
+Canon EOS 1500D was announce in Feb 2018, sales start in May 2018
+http://www.canon.com.cn/news/products/2018/pr_2018_02_26-10_00_00.html  
+http://www.canon.com.cn/product/1500d/spec1.html
+
+Nice list of Canon Software on UK site
+https://www.canon.co.uk/support/camera_software/
+
 https://www.codeproject.com/Articles/688276/Canon-EDSDK-Tutorial-in-Csharp
 
 
