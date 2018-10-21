@@ -1,3 +1,10 @@
+driver license 驾驶执照
+
+- https://www.saporedicina.com/english/driving-in-china-get-license/
+- <jiakaobaodian.com>
+- http://www.jxydt.info/
+
+
 Shenzhen BBC gallery http://www.bbc.com/capital/gallery/20170809-inside-chinas-skyscraper-capital
 
 [Tencent and Alibaba are invited to invest in CRC, apply face recognition to the checking of train tickets](http://www.caixinglobal.com/2017-07-17/101117275.html)
