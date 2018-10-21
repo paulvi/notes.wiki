@@ -1,8 +1,9 @@
 driver license 驾驶执照
 
 - https://www.saporedicina.com/english/driving-in-china-get-license/
-- <jiakaobaodian.com>
+- http://jiakaobaodian.com
 - http://www.jxydt.info/
+- http://www.chinadriver.org/exam/exam_en.php
 
 
 Shenzhen BBC gallery http://www.bbc.com/capital/gallery/20170809-inside-chinas-skyscraper-capital
