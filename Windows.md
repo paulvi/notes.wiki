@@ -9,3 +9,14 @@
 Windows 10 downloads updates and upload them (to other users)
 https://www.nextofwindows.com/windows-10-new-feature-limit-bandwidth-for-windows-update
 
+## Configure tray icon on Windows 10 became tricky
+
+https://winaero.com/blog/show-hide-system-icons-tray-windows-10/
+
+`shell:::{05d7b0f4-2121-4eff-bf6b-ed3f69b894d9}`
+
+![](https://winaero.com/blog/wp-content/uploads/2015/08/Windows-10-run-old-notification-icons-dialog.png)
+
+![](https://winaero.com/blog/wp-content/uploads/2015/08/Windows-10-old-notification-icons-dialog-600x463.png)
+
+
