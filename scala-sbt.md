@@ -1,8 +1,9 @@
 
 ## Configure Nexus
 
-1) For 1 project add into `build.sbt`:
-(from https://help.sonatype.com/repomanager2/maven-and-other-build-tools/sbt )
+1) For 1 project add into `build.sbt`:  
+(from https://help.sonatype.com/repomanager2/maven-and-other-build-tools/sbt  
+and https://help.sonatype.com/repomanager3/maven-repositories#MavenRepositories-SBT)
 
 ```
 resolvers += "Nexus" at "http://localhost:8081/nexus/content/groups/public"
