@@ -6,7 +6,7 @@
 and https://help.sonatype.com/repomanager3/maven-repositories#MavenRepositories-SBT)
 
 ```
-resolvers += "Nexus" at "http://localhost:8081/nexus/content/groups/public"
+resolvers += "Nexus" at "http://localhost:8081/nexus/content/groups/public/"
 ```
 
 2) For all
