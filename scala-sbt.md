@@ -1,6 +1,15 @@
 
 ## Configure Nexus
 
+1) For 1 project add into `build.sbt`:
+(from https://help.sonatype.com/repomanager2/maven-and-other-build-tools/sbt )
+
+```
+resolvers += "Nexus" at "http://localhost:8081/nexus/content/groups/public"
+```
+
+2) For all
+
 from https://stackoverflow.com/questions/4348805/how-to-access-a-secured-nexus-with-sbt
 
 ```
