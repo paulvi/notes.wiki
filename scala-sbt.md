@@ -1,3 +1,7 @@
+## %% vs %
+
+https://www.scala-sbt.org/1.x/docs/Library-Dependencies.html#Getting+the+right+Scala+version+with
+
 
 ## Configure Nexus
 
