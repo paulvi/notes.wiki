@@ -6,7 +6,7 @@ However did not work for sbt 1.2.8
 
 ```sbt
 libraryDependencies ++= Seq(
-  "org.apache.spark" % "spark-core_2.11" % "2.4.1"
+  "org.apache.spark" %% "spark-core" % "2.4.1"
 )
 ```
 
