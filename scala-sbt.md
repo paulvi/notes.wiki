@@ -2,6 +2,16 @@
 
 https://www.scala-sbt.org/1.x/docs/Library-Dependencies.html#Getting+the+right+Scala+version+with
 
+However did not work for sbt 1.2.8
+
+```sbt
+libraryDependencies ++= Seq(
+  "org.apache.spark" % "spark-core_2.11" % "2.4.1"
+)
+```
+
+org.apache.spark#spark-core_2.11_2.12;2.4.1: not found
+
 
 ## Configure Nexus
 
