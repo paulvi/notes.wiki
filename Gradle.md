@@ -30,6 +30,9 @@ configurations.all {
 - http://stackoverflow.com/questions/13210037/how-to-use-sonatype-nexus-with-gradle-to-proxy-repsitories
 
 // https://docs.gradle.org/current/userguide/init_scripts.html
+
+Put a file called `init.gradle` (or `init.gradle.kts` for Kotlin) in the `USER_HOME/.gradle/` directory.
+
 ```gradle
 /* add looking-up in local Maven repo, don't download twice! */
 allprojects {
