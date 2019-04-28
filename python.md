@@ -11,3 +11,6 @@ Downey’s books are available for free download.
 https://github.com/AllenDowney/ThinkPython2  
 ->  
 http://greenteapress.com/wp/think-python-2e/
+
+中文翻译现在
+http://codingpy.com/books/thinkpython2/
