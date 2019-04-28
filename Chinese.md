@@ -1,4 +1,4 @@
-Tool for entering Chinese
+Tool for entering Chinese  
 https://www.mobilefish.com/services/chinese_handwriting_recognition/chinese_handwriting_recognition.php
 
 
