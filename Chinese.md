@@ -1,3 +1,7 @@
+Tool for entering Chinese
+https://www.mobilefish.com/services/chinese_handwriting_recognition/chinese_handwriting_recognition.php
+
+
 - 工作干好的标准是：首先充分理解、明白公司交给自己的任务是什么，要彻底清楚自己提交给公司的是什么，然后尽可能在最短的时间完成任务。当公司交给你的每一项任务，你都能保质保量完成，公司就会交给你更多任务，会把别人做不好的事交给你做，做的事情越多，你的能力提高的就越快，这样公司就会不断给你增加任务，你就会不断发展，不断进步。
 
 
