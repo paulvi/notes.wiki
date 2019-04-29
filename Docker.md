@@ -1,3 +1,9 @@
+
+Latest Docker Desktop disables VirtualBox
+https://stackoverflow.com/questions/47081205/simple-instructions-needed-for-enabling-and-disabling-hyper-v-docker
+
+
+
 https://docs.docker.com/compose/overview/  
 Searching "docker-compose.yml for Spring Boot"
 https://github.com/cer/microservices-examples  
