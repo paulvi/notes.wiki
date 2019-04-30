@@ -1,4 +1,7 @@
 ## Debian 9
+
+https://www.debian.org/doc/manuals/debian-reference/index.en.html
+
 Network config
 https://manjaro.site/how-to-configure-static-ip-address-on-debian-9-0/
 
