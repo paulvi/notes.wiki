@@ -1,5 +1,18 @@
 ## Debian 9
 
+Instead of searching Internet, 
+the best destination is actually Bitnami docs 
+
+https://docs.bitnami.com/virtual-machine/faq/configuration/configure-static-address/ 
+```
+[Match] 
+Name=INTERFACE-NAME 
+
+[Network] 
+Address=10.200.10.166/24 
+Gateway=10.200.10.254 
+DNS=10.200.10.1,10.200.10.2
+```
 https://www.debian.org/doc/manuals/debian-reference/index.en.html
 
 Network config
