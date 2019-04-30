@@ -3,6 +3,8 @@
 https://vitalflux.com/nexus-repository-docker-registry-windows/  
 https://help.sonatype.com/repomanager3/private-registry-for-docker  
 
+https://github.com/TerrenceMiao/nexus/wiki/Setup-Docker-Private-Registry-in-Nexus-Repository-OSS-3.0.0  
+
 
 ## Other
 
