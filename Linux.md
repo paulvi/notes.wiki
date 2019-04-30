@@ -1,3 +1,19 @@
+## Debian 9
+Network config
+https://manjaro.site/how-to-configure-static-ip-address-on-debian-9-0/
+
+on Debian 9 `/etc/netwrok/interfaces` 
+is actually reading `/etc/netwrok/interfaces.d/setup` file
+```
+#iface eth0 inet dhcp 
+iface eth0 inet static 
+address 10.200.10.166 
+netmask 255.255.255.0 
+gateway 10.200.10.254 
+dns-nameservers 10.200.10.1,10.200.10.2
+```
+
+
 # Unsorted
 
 Why `enp0s3` and not `eth0` https://askubuntu.com/questions/704035/no-eth0-listed-in-ifconfig-a-only-enp0s3-and-lo
