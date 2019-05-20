@@ -13,6 +13,7 @@ Peking University HSBC Business School
 	国家留学网
 	www.csc.edu.cn
 	010 88395090
+    http://english.pkusz.edu.cn/admissions/
     PHBS MBA
     https://english.phbs.pku.edu.cn/academics/MBAt/
 
