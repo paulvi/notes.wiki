@@ -5,10 +5,6 @@ Shenzhen Institute of Technology (深圳技师学院)
 Shenzhen Radio and TV University
 Shenzhen Institute of Information Technology
 Shenzhen Graduate School of Peking University
-Shenzhen Graduate School of Tsinghua University
-Harbin Institute of Technology (Shenzhen)
-Shenzhen Technical University
-Southern University of Science and Technology (SUSTech)
 Peking University HSBC Business School
 	https://english.phbs.pku.edu.cn/2018/news_0918/1792.html
 	https://english.phbs.pku.edu.cn/admissions/Admissions_Bulletin/
@@ -17,6 +13,14 @@ Peking University HSBC Business School
 	国家留学网
 	www.csc.edu.cn
 	010 88395090
+    PHBS MBA
+    https://english.phbs.pku.edu.cn/academics/MBAt/
+
+Shenzhen Graduate School of Tsinghua University
+Harbin Institute of Technology (Shenzhen)
+Shenzhen Technical University
+Southern University of Science and Technology (SUSTech)
+
 
 Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences
 The Chinese University of Hong Kong, Shenzhen
