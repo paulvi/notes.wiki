@@ -18,6 +18,7 @@ Peking University HSBC Business School
     https://english.phbs.pku.edu.cn/academics/MBAt/
 
 Shenzhen Graduate School of Tsinghua University
+    https://www.tsinghua.edu.cn/publish/szen/
 Harbin Institute of Technology (Shenzhen)
 Shenzhen Technical University
 Southern University of Science and Technology (SUSTech)
