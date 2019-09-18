@@ -9,6 +9,7 @@ has maybe all abbreviations
 
 WebRTC架构简介
 https://blog.csdn.net/fishmai/article/details/69681595
+![](https://img-my.csdn.net/uploads/201205/03/1336013710_9999.png)
 
 ![](https://raw.githubusercontent.com/jitsi/docker-jitsi-meet/master/resources/docker-jitsi-meet.png)
 from https://github.com/jitsi/docker-jitsi-meet
