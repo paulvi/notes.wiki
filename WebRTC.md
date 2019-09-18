@@ -1,11 +1,20 @@
 
-https://github.com/coturn/coturn
-has good references to various RFC standards
+![](https://webrtcglossary.com/wp-content/uploads/2014/09/WebRTC-stack.png)
+image taken from the great book High Performance Browser Networking
+
+
 
 https://webrtcglossary.com/
 has maybe all abbreviations
 
+WebRTC架构简介
+https://blog.csdn.net/fishmai/article/details/69681595
 
+![](https://raw.githubusercontent.com/jitsi/docker-jitsi-meet/master/resources/docker-jitsi-meet.png)
+from https://github.com/jitsi/docker-jitsi-meet
+
+https://github.com/coturn/coturn
+has good references to various RFC standards
 
 ## Books
 all books are dated 2013-2015
