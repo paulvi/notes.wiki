@@ -74,3 +74,14 @@ https://rtcdeveloper.com
 -> https://webrtc.org.cn/
 -> https://www.agora.io/
 
+## In Russian
+
+https://habr.com/en/company/yandex/blog/419951/
+- https://github.com/webrtc/adapter
+- https://github.com/peers/peerjs
+- https://github.com/jselbie/stunserver - http://www.stunprotocol.org/ STUNTMAN 
+    - https://www.codeproject.com/Articles/18492/STUN-Client
+- https://github.com/jitsi/turnserver Archieved 2015
+- https://github.com/openrtc-io/awesome-webrtc
+
+
