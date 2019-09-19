@@ -48,3 +48,20 @@ https://microsoft.github.io/MixedReality-WebRTC/
 
 older blogs
 https://webrtc.is (search Microsoft)
+
+https://github.com/radioman/WebRtc.NET/ 
+old 2017, but likely the only C# example
+![](https://github.com/radioman/WebRtc.NET/blob/master/web/demo.gif?raw=true)
+
+
+### In China
+
+RTC 2019—第五届实时互联网大会  
+http://2019.rtcexpo.org/  
+https://www.bagevent.com/event/5248890
+
+https://rtcdeveloper.com
+
+-> https://webrtc.org.cn/
+-> https://www.agora.io/
+
