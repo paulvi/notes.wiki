@@ -24,6 +24,8 @@ from https://github.com/jitsi/docker-jitsi-meet
 https://github.com/coturn/coturn
 has good references to various RFC standards
 
+![](https://cdn.comss.net/img/012017/2018-03-29_11-38-01221.png)
+
 ## Books
 all books are dated 2013-2015
 
