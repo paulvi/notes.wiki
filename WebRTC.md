@@ -26,6 +26,11 @@ has good references to various RFC standards
 
 ![](https://cdn.comss.net/img/012017/2018-03-29_11-38-01221.png)
 
+# Links
+
+https://github.com/openrtc-io/awesome-webrtc
+- https://github.com/feross/simple-peer
+
 ## Books
 all books are dated 2013-2015
 
@@ -82,6 +87,5 @@ https://habr.com/en/company/yandex/blog/419951/
 - https://github.com/jselbie/stunserver - http://www.stunprotocol.org/ STUNTMAN 
     - https://www.codeproject.com/Articles/18492/STUN-Client
 - https://github.com/jitsi/turnserver Archieved 2015
-- https://github.com/openrtc-io/awesome-webrtc
 
 
