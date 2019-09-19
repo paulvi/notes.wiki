@@ -7,6 +7,12 @@ image taken from the great book High Performance Browser Networking
 https://webrtcglossary.com/
 has maybe all abbreviations
 
+webrtc infrastructure tutorial
+https://www.html5rocks.com/en/tutorials/webrtc/infrastructure/
+
+Standards/RFC tracker
+https://datatracker.ietf.org/doc/draft-nandakumar-rtcweb-sdp/
+
 WebRTC架构简介
 https://blog.csdn.net/fishmai/article/details/69681595
 ![](https://img-my.csdn.net/uploads/201205/03/1336013710_9999.png)
