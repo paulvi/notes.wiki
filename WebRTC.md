@@ -36,6 +36,9 @@ https://github.com/openrtc-io/awesome-webrtc
 ## Books
 all books are dated 2013-2015
 
+High Performance Browser Networking by Ilya Grigorik  |  O'Reilly 
+https://hpbn.co/webrtc/
+
 ## AI 
 
 https://www.krankygeek.com/research
