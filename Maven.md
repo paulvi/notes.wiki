@@ -1,5 +1,15 @@
 # Maven
 
+`settings.xml` mirror configuration
+
+    <mirror>
+      <id>aliyun</id>
+      <mirrorOf>*</mirrorOf>
+      <name>Maven Aliyun</name>
+      <url>https://maven.aliyun.com/repository/public</url>
+    </mirror> 
+
+
 Go Offline
 
     mvn dependency:go-offline
