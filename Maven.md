@@ -14,7 +14,7 @@ Go Offline
 
     mvn dependency:go-offline
 
-Download suources and javadocs
+Download sources and javadocs
 
     mvn dependency:sources
     mvn dependency:resolve -Dclassifier=javadoc
