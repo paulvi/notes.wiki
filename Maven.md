@@ -268,3 +268,8 @@ to the POM file and then setting different profiles for JAR and WAR:
 Not that both .jar and .war can be run with  
 `java -jar name.war`
 
+## Tycho
+
+Version increase
+
+`mvn -Dtycho.mode=maven org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion=1.1.0-SNAPSHOT`
