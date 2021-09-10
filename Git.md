@@ -2,7 +2,7 @@
 
 
 
-### GitHub API key
+### GitHub Personal access tokens
 
 visit https://github.com/settings/tokens (Settings -> Personal access tokens -> Personal access tokens)
 
