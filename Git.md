@@ -1,3 +1,20 @@
+# Git and GitHub
+
+
+
+### GitHub API key
+
+visit https://github.com/settings/tokens (Settings -> Personal access tokens -> Personal access tokens)
+
+`git clone https://<username>:<githubtoken>@github.com/<username>/<repositoryname>.git`
+
+`git remote set-url origin https://<token>@github.com/<username>/<repo>`
+
+https://stackoverflow.com/questions/68775869/support-for-password-authentication-was-removed-please-use-a-personal-access-to#:~:text=From%20August%2013%2C%202021%2C%20GitHub,a%20PAT%20on%20your%20system.
+
+### Git
+
+
 http://stackoverflow.com/questions/3230074/git-pushing-specific-commit
 
 `git push <remotename> <commit SHA>:<remotebranchname>` should do the trick, provided <remotebranchname> already exists on the remote. If it doesn't, use   
