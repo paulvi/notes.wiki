@@ -6,6 +6,9 @@ git config --global alias.ll "config --list --local"
 git config --global alias.lg "config --list --global"
 ```
 
+Check where exactly a property is stored:
+`grep ll .git/config ~/.gitconfig /etc/gitconfig`
+
 `git config --global alias.changeemail "config user.email myother@email.com"`
 
 
