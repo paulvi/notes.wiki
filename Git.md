@@ -6,6 +6,8 @@ git config --global alias.ll "config --list --local"
 git config --global alias.lg "config --list --global"
 ```
 
+`git config --global alias.changeemail "config user.email myother@email.com"`
+
 
 # Git and GitHub
 
