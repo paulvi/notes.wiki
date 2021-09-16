@@ -1,3 +1,12 @@
+
+Configer `git ll` and `git lg`:
+
+```
+git config --global alias.ll "config --list --local"
+git config --global alias.lg "config --list --global"
+```
+
+
 # Git and GitHub
 
 
