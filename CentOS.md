@@ -1,6 +1,6 @@
 
 ### Install MS Teams app on CentOS/Rocky Linux 
-
+```
 su -
 sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
 
@@ -15,3 +15,4 @@ yum remove teams
 yum install https://packages.microsoft.com/yumrepos/ms-teams/teams-1.4.00.7556-1.x86_64.rpm
 nano /etc/yum.repos.d/teams.repo
 yum check-update
+```
