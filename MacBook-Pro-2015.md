@@ -8,6 +8,6 @@ https://en.wikipedia.org/wiki/MacBook_Pro#Third_generation_(Retina)
 
 Cables:  
 for HDMI needs active  
-https://www.startech.com/en-us/audio-video-products/mdp2hd4k60s
+https://www.startech.com/en-us/audio-video-products/mdp2hd4k60s  
 for DP is just wire  
 https://www.amazon.de/Rankie-DisplayPort-Thunderbolt-DispalyPort-Schwarz/dp/B00YOQYQWY
